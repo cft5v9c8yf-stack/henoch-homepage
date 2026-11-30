@@ -165,6 +165,8 @@ h2 {
 .w { max-width: var(--max); margin: 0 auto; padding-left: max(var(--pad), env(safe-area-inset-left, 0px)); padding-right: max(var(--pad), env(safe-area-inset-right, 0px)); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: calc(22px + env(safe-area-inset-top, 0px)) 0 0; }
 .brand { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; color: var(--ink); text-decoration: none; }
+.brand-sub { font-weight: 400; opacity: .75; }
+.brand-sub[hidden] { display: none; }
 .bar-r { display: flex; gap: 26px; }
 .bar-r a { font: 600 1rem/1 var(--sans); color: var(--ink); text-decoration: none; padding: 10px 0; }
 .bar-r a:hover, .bar-r a[aria-current] { text-decoration: underline; text-underline-offset: 5px; }
