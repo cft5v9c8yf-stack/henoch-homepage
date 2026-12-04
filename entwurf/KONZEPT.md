@@ -1,5 +1,7 @@
 # Henoch Notizen – Konzept
 
+> **Hinweis:** `ANALYSE.md` empfiehlt, keine eigene App zu bauen, sondern Bücher und Schnellnotiz in Henoch aufzunehmen. Dieses Konzept bleibt als Grundlage für Gestaltung und Bausteine.
+
 Arbeitstitel. Stand: 4. Dezember 2026. Entwurf zum Ansehen: `entwurf/notizen.html` (hell und dunkel umschaltbar, Schriften eingebettet). Er wird mit `python3 entwurf/erzeugen.py entwurf/notizen.html` aus dem Repo-Stamm neu erzeugt.
 
 ## 1. Worum es geht
