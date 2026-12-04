@@ -116,7 +116,7 @@ Ehrlich bleibt: Wer in drei Sekunden etwas festhalten will, ist mit Apple Notize
 ## 7. Nächste Schritte
 
 1. Entscheiden: Integration in Henoch statt eigener App.
-2. Den Entwurf auf drei Henoch-Bildschirme umbauen: *Wort → Bücher*, *Buchseite mit Gedanken*, *Schnellnotiz mit der Feder*. Dazu die Vesper mit „Was bleibt?“.
+2. Die drei Henoch-Bildschirme ansehen: `henoch-buecher.html` (*Wort → Bücher*, *Ein Buch*, *Die Feder*, erzeugt mit `python3 entwurf/erzeugen-henoch.py entwurf/henoch-buecher.html`). Offen: die Vesper mit „Was bleibt?“ und „Dank und Rückschau“ mit den Gedanken des Tages.
 3. Mit drei bis fünf Brüdern zwei Wochen ausprobieren, bevor gebaut wird. Leitfrage: Wird die Feder unterwegs benutzt, und kommen die Buchgedanken wieder?
 
 ## Quellen

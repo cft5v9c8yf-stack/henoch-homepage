@@ -2,7 +2,6 @@
 """Erzeugt entwurf/notizen.html – Entwurf der Notiz-App im Henoch-Design."""
 import sys
 
-OUT = sys.argv[1]
 
 # ---------- Symbole (Linien wie in Henoch, 24er Raster) ----------
 I = {
@@ -489,33 +488,43 @@ mark{background:var(--gold-soft);color:inherit;border-radius:3px;box-shadow:0 0 
 .search-in{margin-top:20px}
 """
 
-parts = []
-parts.append('<!DOCTYPE html>\n<html lang="de">\n<head>\n<meta charset="utf-8">\n'
+def embed_fonts(html):
+    import base64, os, re
+    fonts = os.environ.get('FONTS', 'fonts')
+    def emb(m):
+        data = base64.b64encode(open(os.path.join(fonts, m.group(1) + '.woff2'), 'rb').read()).decode()
+        return "url('data:font/woff2;base64," + data + "')"
+    return re.sub(r"url\('FONT:([a-z0-9-]+)\.woff2'\)", emb, html)
+
+
+TOGGLE = ('<button class="tog" onclick="var r=document.documentElement;'
+          'r.dataset.theme=r.dataset.theme===\'dark\'?\'\':\'dark\'">Hell / Dunkel</button>')
+
+
+def write_page(out, title, intro, screens, css=None):
+    parts = ['<!DOCTYPE html>\n<html lang="de">\n<head>\n<meta charset="utf-8">\n'
              '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
              '<meta name="robots" content="noindex">\n'
-             '<title>Henoch Notizen – Entwurf</title>\n<style>' + CSS + '</style>\n</head>\n<body>\n<div class="page">\n')
-parts.append('<div class="intro"><div class="icons">'
-             f'<figure>{app_icon(False, 150)}<figcaption>Hell</figcaption></figure>'
-             f'<figure>{app_icon(True, 150)}<figcaption>Dunkel</figcaption></figure>'
-             f'<figure>{app_icon(False, 60)}<figcaption>Auf dem Bildschirm</figcaption></figure></div>'
-             '<div><h1>Henoch Notizen – Entwurf</h1>'
-             '<p>Gedanken und Lesenotizen bewusst festhalten. Gestaltet wie Henoch: dieselben Farben, Schriften, Karten, '
-             'Umschalter und dieselbe Leiste. Das Zeichen ist eine Hand mit Feder, die auf einer Linie schreibt – '
-             'die Linie wie der Horizont im Henoch-Logo, die Feder in Gold wie die Sonne. '
-             'Texte und Bücher sind Beispiele. Das Konzept steht in <code>KONZEPT.md</code>.</p>'
-             '<button class="tog" onclick="var r=document.documentElement;r.dataset.theme=r.dataset.theme===\'dark\'?\'\':\'dark\'">Hell / Dunkel</button>'
-             '</div></div>\n')
-for name, phones in SCREENS:
-    parts.append(f'<section class="grp"><h2>{name}</h2><div class="row">\n' + '\n'.join(phones) + '\n</div></section>\n')
-parts.append('</div>\n</body>\n</html>\n')
+             f'<title>{title}</title>\n<style>' + (css or CSS) + '</style>\n</head>\n<body>\n<div class="page">\n',
+             intro]
+    for name, phones in screens:
+        parts.append(f'<section class="grp"><h2>{name}</h2><div class="row">\n' + '\n'.join(phones) + '\n</div></section>\n')
+    parts.append('</div>\n</body>\n</html>\n')
+    with open(out, 'w', encoding='utf-8') as f:
+        f.write(embed_fonts(''.join(parts)))
 
-import base64, os, re
-html = ''.join(parts)
-FONTS = os.environ.get('FONTS', 'fonts')
-def emb(m):
-    data = base64.b64encode(open(os.path.join(FONTS, m.group(1) + '.woff2'), 'rb').read()).decode()
-    return "url('data:font/woff2;base64," + data + "')"
-html = re.sub(r"url\('FONT:([a-z0-9-]+)\.woff2'\)", emb, html)
-with open(OUT, 'w', encoding='utf-8') as f:
-    f.write(html)
-print('ok')
+
+INTRO = ('<div class="intro"><div class="icons">'
+         f'<figure>{app_icon(False, 150)}<figcaption>Hell</figcaption></figure>'
+         f'<figure>{app_icon(True, 150)}<figcaption>Dunkel</figcaption></figure>'
+         f'<figure>{app_icon(False, 60)}<figcaption>Auf dem Bildschirm</figcaption></figure></div>'
+         '<div><h1>Henoch Notizen – Entwurf</h1>'
+         '<p>Gedanken und Lesenotizen bewusst festhalten. Gestaltet wie Henoch: dieselben Farben, Schriften, Karten, '
+         'Umschalter und dieselbe Leiste. Das Zeichen ist eine Hand mit Feder, die auf einer Linie schreibt – '
+         'die Linie wie der Horizont im Henoch-Logo, die Feder in Gold wie die Sonne. '
+         'Texte und Bücher sind Beispiele. Das Konzept steht in <code>KONZEPT.md</code>.</p>' + TOGGLE +
+         '</div></div>\n')
+
+if __name__ == '__main__':
+    write_page(sys.argv[1], 'Henoch Notizen – Entwurf', INTRO, SCREENS)
+    print('ok')
