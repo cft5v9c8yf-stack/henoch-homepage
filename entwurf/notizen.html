@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henoch Notizen – Entwurf</title>
+<style>
+@font-face{font-family:'Literata';font-weight:400;src:url('../fonts/literata-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Literata';font-weight:600;src:url('../fonts/literata-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Literata';font-style:italic;font-weight:400;src:url('../fonts/literata-latin-400-italic.woff2') format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:400;src:url('../fonts/source-sans-3-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:600;src:url('../fonts/source-sans-3-latin-600-normal.woff2') format('woff2')}
+:root{--paper:#f6f4ef;--sheet:#fff;--ink:#1d2330;--muted:#636a76;--rule:#ddd8ce;--rubric:#8c2f2f;--accent:#2e4057;--on-accent:#fff;--link:#7a5d00;--sun:#c49c00;--gold-soft:#f7efd6;--stage:#e4dfd4;
+--serif:'Literata',Georgia,serif;--sans:'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif}
+[data-theme=dark]{--paper:#131a26;--sheet:#1b2432;--ink:#e8e3d8;--muted:#9aa2af;--rule:#2c3748;--rubric:#e07a6e;--accent:#d8d0c0;--on-accent:#131a26;--link:#e0b93a;--sun:#d9ae00;--gold-soft:#2e2a1c;--stage:#0b1019}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--sans);background:var(--stage);color:var(--ink);padding:24px 16px 48px;min-height:100vh}
+.bar{max-width:1240px;margin:0 auto 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.bar h1{font:600 20px var(--serif)}
+.bar p{color:var(--muted);font-size:14px}
+.tog{font:600 14px var(--sans);border:1px solid var(--rule);background:var(--sheet);color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer}
+.row{display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+figure{display:flex;flex-direction:column;align-items:center;gap:10px}
+figcaption{font-size:13px;color:var(--muted)}
+.phone{width:390px;height:780px;background:var(--paper);border:10px solid #0d1117;border-radius:44px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.top{padding:22px 18px 10px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--rule)}
+.top h2{font:600 22px var(--serif)}
+.top .sub{font-size:13px;color:var(--muted)}
+.top a{font:600 15px var(--sans);color:var(--link)}
+.search{margin:12px 18px 4px;border:1px solid var(--rule);border-radius:12px;background:var(--sheet);padding:10px 14px;color:var(--muted);font-size:15px}
+.scroll{flex:1;overflow:auto;padding:4px 0 90px}
+.month{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:18px 18px 6px}
+.note{display:grid;grid-template-columns:62px 1fr;gap:0 14px;padding:14px 18px;border-bottom:1px solid var(--rule);position:relative}
+.date{border-right:2px solid var(--rule);padding-right:10px;text-align:right;font-size:13px;color:var(--muted);line-height:1.3}
+.date b{display:block;font:600 22px var(--serif);color:var(--ink)}
+.date i{font-style:normal;color:var(--sun)}
+.ref{font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--rubric);margin-bottom:3px}
+.note p{font:400 16px/1.55 var(--serif);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.note.open .date{border-right-color:var(--sun)}
+.year{margin:14px 18px 4px;background:var(--gold-soft);border-left:3px solid var(--sun);border-radius:0 12px 12px 0;padding:12px 14px}
+.year small{font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--link)}
+.year p{font:italic 400 15px/1.5 var(--serif);margin-top:4px}
+.fab{position:absolute;left:18px;right:18px;bottom:18px;background:var(--accent);color:var(--on-accent);border-radius:12px;text-align:center;padding:14px;font:600 16px var(--sans)}
+.tabs{display:flex;gap:8px;padding:12px 18px 0}
+.chip{border:1px solid var(--rule);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--muted);background:var(--sheet)}
+.chip.on{border-color:var(--accent);color:var(--ink);font-weight:600}
+.write{flex:1;padding:18px 18px 0;overflow:hidden}
+.when{font-size:14px;color:var(--muted)}.when i{font-style:normal;color:var(--sun)}
+.verse{display:inline-block;margin:12px 0 8px;font:600 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--rubric);border-bottom:1px solid var(--rule);padding-bottom:4px}
+.title{font:600 24px/1.25 var(--serif);margin-bottom:12px}
+.body p{font:400 17px/1.7 var(--serif);margin-bottom:12px}
+.body blockquote{border-left:3px solid var(--rubric);padding-left:12px;font:italic 400 16px/1.6 var(--serif);color:var(--muted);margin:4px 0 14px}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--sun);vertical-align:-3px}
+.tools{display:flex;justify-content:space-between;padding:12px 18px 18px;border-top:1px solid var(--rule);font:600 15px var(--sans);color:var(--link)}
+.tools span:last-child{color:var(--muted);font-weight:400}
+.tpl{margin:14px 18px 0;background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:16px}
+.tpl h3{font:600 18px var(--serif);margin-bottom:4px}
+.tpl p{font-size:14px;color:var(--muted);line-height:1.45}
+.tpl ul{list-style:none;padding:0;margin-top:10px;font-size:14px;color:var(--ink)}
+.tpl li{padding:5px 0;border-top:1px solid var(--rule)}
+.tpl li b{color:var(--rubric);font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
+.lead{padding:20px 18px 0;font:400 15px/1.5 var(--serif);color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div><h1>Henoch · Notizen – Entwurf</h1><p>Drei Ansichten: Dein Heft, Schreiben, Vorlagen · Texte sind Beispiele</p></div>
+  <button class="tog" onclick="var d=document.body;d.parentElement.dataset.theme=d.parentElement.dataset.theme==='dark'?'':'dark'">Hell / Dunkel</button>
+</div>
+
+<div class="row">
+
+<figure>
+<div class="phone">
+  <div class="top"><div><h2>Dein Heft</h2><div class="sub">47 Einträge</div></div><a>Vorlagen</a></div>
+  <div class="search">Suchen …</div>
+  <div class="tabs"><span class="chip on">Alle</span><span class="chip">Lesen</span><span class="chip">Predigt</span><span class="chip">Gebet</span></div>
+  <div class="scroll">
+    <div class="year"><small>Vor einem Jahr</small><p>„Herr, lehre mich warten – und dabei nicht müde werden.“</p></div>
+    <div class="month">Dezember 2026</div>
+    <div class="note open"><div class="date"><b>4</b>Fr<br><i>☀</i> Morgen</div><div><div class="ref">Lesen · Psalm 27,14</div><p>Harre des Herrn! Sei getrost und unverzagt und harre des Herrn! Heute will ich Ihm zuerst meine Unruhe bringen, bevor ich das Telefon in die Hand nehme.</p></div></div>
+    <div class="note"><div class="date"><b>3</b>Do<br><i style="color:var(--muted)">☾</i> Abend</div><div><div class="ref">Gebet</div><p>Dank für das Gespräch mit Thomas. Bitte um Weisheit für die Entscheidung am Montag. Fürbitte für Mama und ihre Untersuchung.</p></div></div>
+    <div class="note"><div class="date"><b>1</b>Di<br><i>☀</i> Morgen</div><div><div class="ref">Predigt · Lukas 15,20</div><p>Der Vater läuft dem Sohn entgegen. Kernaussage: Gnade kommt zuerst, die Umkehr folgt. Mitnehmen: Ich muss nicht erst „in Ordnung“ sein.</p></div></div>
+    <div class="month">November 2026</div>
+    <div class="note"><div class="date"><b>28</b>Sa<br><i style="color:var(--muted)">☾</i> Abend</div><div><div class="ref">Lesen · Johannes 15,5</div><p>Ohne Ihn kann ich nichts tun. Das ist keine Drohung, sondern eine Einladung.</p></div></div>
+  </div>
+  <div class="fab">Neue Notiz</div>
+</div>
+<figcaption>1 · Dein Heft</figcaption>
+</figure>
+
+<figure>
+<div class="phone">
+  <div class="top"><a>Fertig</a><span class="sub">gespeichert</span></div>
+  <div class="write">
+    <div class="when"><i>☀</i> Morgen · Freitag, 4. Dezember</div>
+    <div class="verse">Lesen · Psalm 27,14</div>
+    <div class="title">Harren, nicht hetzen</div>
+    <div class="body">
+      <blockquote>Harre des Herrn! Sei getrost und unverzagt und harre des Herrn!</blockquote>
+      <p>Heute will ich Ihm zuerst meine Unruhe bringen, bevor ich das Telefon in die Hand nehme.</p>
+      <p>Warten heißt nicht Nichtstun. Es heißt, Ihm den ersten Platz zu lassen<span class="caret"></span></p>
+    </div>
+  </div>
+  <div class="tools"><span>Bibelstelle</span><span>Zitat</span><span>Vorlage</span><span>Löschen</span></div>
+</div>
+<figcaption>2 · Schreiben – ohne Formatierungsleiste</figcaption>
+</figure>
+
+<figure>
+<div class="phone">
+  <div class="top"><div><h2>Neue Notiz</h2><div class="sub">Womit beginnst du?</div></div><a>Abbrechen</a></div>
+  <div class="scroll">
+    <div class="tpl"><h3>Leere Seite</h3><p>Einfach schreiben, wie es kommt.</p></div>
+    <div class="tpl"><h3>Lesenotiz</h3><p>Beim Bibellesen, zu einem Text.</p><ul><li><b>Stelle</b>Wo lese ich?</li><li><b>Beobachtung</b>Was steht da?</li><li><b>Anwendung</b>Was folgt für mich?</li></ul></div>
+    <div class="tpl"><h3>Predigtnotiz</h3><p>Für den Gottesdienst.</p><ul><li><b>Text</b>Predigttext und Redner</li><li><b>Kernaussage</b>Ein Satz</li><li><b>Mitnehmen</b>Was nehme ich mit?</li></ul></div>
+    <div class="tpl"><h3>Gebet</h3><p>Dank, Bitte und Fürbitte.</p><ul><li><b>Dank</b></li><li><b>Bitte</b></li><li><b>Fürbitte</b></li></ul></div>
+  </div>
+</div>
+<figcaption>3 · Lesen und Predigt gleichberechtigt – eine Notiz, zwei Wege</figcaption>
+</figure>
+
+</div>
+</body>
+</html>
