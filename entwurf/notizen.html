@@ -65,7 +65,7 @@ figcaption{font-size:13px;color:var(--muted)}
 </head>
 <body>
 <div class="bar">
-  <div><h1>Henoch · Notizen – Entwurf</h1><p>Vier Ansichten: Dein Heft, Schreiben, Vorlagen, Bücher · Texte sind Beispiele</p></div>
+  <div><h1>Henoch · Notizen – Entwurf</h1><p>Vier Ansichten · Bibelstellen werden nur als Angabe getippt, keine Bibel eingebaut · Texte sind Beispiele</p></div>
   <button class="tog" onclick="var d=document.body;d.parentElement.dataset.theme=d.parentElement.dataset.theme==='dark'?'':'dark'">Hell / Dunkel</button>
 </div>
 
@@ -75,13 +75,12 @@ figcaption{font-size:13px;color:var(--muted)}
 <div class="phone">
   <div class="top"><div><h2>Dein Heft</h2><div class="sub">47 Einträge</div></div><a>Vorlagen</a></div>
   <div class="search">Suchen …</div>
-  <div class="tabs"><span class="chip on">Alle</span><span class="chip">Lesen</span><span class="chip">Predigt</span><span class="chip">Gebet</span><span class="chip">Bücher</span></div>
   <div class="scroll">
     <div class="year"><small>Vor einem Jahr</small><p>„Herr, lehre mich warten – und dabei nicht müde werden.“</p></div>
     <div class="month">Dezember 2026</div>
     <div class="note open"><div class="date"><b>4</b>Fr<br><i>☀</i> Morgen</div><div><div class="ref">Lesen · Psalm 27,14</div><p>Harre des Herrn! Sei getrost und unverzagt und harre des Herrn! Heute will ich Ihm zuerst meine Unruhe bringen, bevor ich das Telefon in die Hand nehme.</p></div></div>
     <div class="note"><div class="date"><b>3</b>Do<br><i style="color:var(--muted)">☾</i> Abend</div><div><div class="ref">Gebet</div><p>Dank für das Gespräch mit Thomas. Bitte um Weisheit für die Entscheidung am Montag. Fürbitte für Mama und ihre Untersuchung.</p></div></div>
-    <div class="note"><div class="date"><b>2</b>Mi<br><i style="color:var(--muted)">☾</i> Abend</div><div><div class="ref">Buch · Der Weg des Pilgers</div><p>S. 112 – „Die enge Pforte ist kein Hindernis, sondern der Anfang.“ Das trifft meine Frage nach dem Neuanfang.</p></div></div>
+    <div class="note"><div class="date"><b>2</b>Mi<br><i style="color:var(--muted)">☾</i> Abend</div><div><div class="ref">Buch · Der Weg des Pilgers</div><p>S. 112 – „Die enge Pforte ist kein Hindernis, sondern der Anfang.“ Dazu: Matthäus 7,13.</p></div></div>
     <div class="note"><div class="date"><b>1</b>Di<br><i>☀</i> Morgen</div><div><div class="ref">Predigt · Lukas 15,20</div><p>Der Vater läuft dem Sohn entgegen. Kernaussage: Gnade kommt zuerst, die Umkehr folgt. Mitnehmen: Ich muss nicht erst „in Ordnung“ sein.</p></div></div>
     <div class="month">November 2026</div>
     <div class="note"><div class="date"><b>28</b>Sa<br><i style="color:var(--muted)">☾</i> Abend</div><div><div class="ref">Lesen · Johannes 15,5</div><p>Ohne Ihn kann ich nichts tun. Das ist keine Drohung, sondern eine Einladung.</p></div></div>
@@ -104,7 +103,7 @@ figcaption{font-size:13px;color:var(--muted)}
       <p>Warten heißt nicht Nichtstun. Es heißt, Ihm den ersten Platz zu lassen<span class="caret"></span></p>
     </div>
   </div>
-  <div class="tools"><span>Bibelstelle</span><span>Zitat</span><span>Vorlage</span><span>Löschen</span></div>
+  <div class="tools"><span>Bibelstelle angeben</span><span>Zitat</span><span>Vorlage</span><span>Löschen</span></div>
 </div>
 <figcaption>2 · Schreiben – ohne Formatierungsleiste</figcaption>
 </figure>
@@ -116,7 +115,7 @@ figcaption{font-size:13px;color:var(--muted)}
     <div class="tpl"><h3>Leere Seite</h3><p>Einfach schreiben, wie es kommt.</p></div>
     <div class="tpl"><h3>Lesenotiz</h3><p>Beim Bibellesen, zu einem Text.</p><ul><li><b>Stelle</b>Wo lese ich?</li><li><b>Beobachtung</b>Was steht da?</li><li><b>Anwendung</b>Was folgt für mich?</li></ul></div>
     <div class="tpl"><h3>Predigtnotiz</h3><p>Für den Gottesdienst.</p><ul><li><b>Text</b>Predigttext und Redner</li><li><b>Kernaussage</b>Ein Satz</li><li><b>Mitnehmen</b>Was nehme ich mit?</li></ul></div>
-    <div class="tpl"><h3>Buchnotiz</h3><p>Zu einem Buch, das du liest.</p><ul><li><b>Buch</b>Titel und Autor</li><li><b>Seite</b>Zitat oder Gedanke</li><li><b>Für mein Leben</b>Was bleibt?</li></ul></div>
+    <div class="tpl"><h3>Buchnotiz</h3><p>Zu einem Buch, das du liest.</p><ul><li><b>Buch</b>Titel und Autor</li><li><b>Seite</b>Zitat oder Gedanke</li><li><b>Bibelstelle</b>Wenn du magst</li><li><b>Für mein Leben</b>Was bleibt?</li></ul></div>
     <div class="tpl"><h3>Gebet</h3><p>Dank, Bitte und Fürbitte.</p><ul><li><b>Dank</b></li><li><b>Bitte</b></li><li><b>Fürbitte</b></li></ul></div>
   </div>
 </div>
@@ -125,14 +124,14 @@ figcaption{font-size:13px;color:var(--muted)}
 
 <figure>
 <div class="phone">
-  <div class="top"><div><h2>Bücher</h2><div class="sub">3 begonnen · 5 gelesen</div></div><a>Neues Buch</a></div>
+  <div class="top"><div><h2>Bücher</h2><div class="sub">8 Bücher</div></div><a>Neues Buch</a></div>
   <div class="scroll">
     <div class="month">Ich lese gerade</div>
-    <div class="note open"><div class="date"><b>112</b>von 240<br>Seiten</div><div><div class="ref">John Bunyan</div><p style="-webkit-line-clamp:2">Der Weg des Pilgers</p><div class="bar2"><span style="width:47%"></span></div><div class="meta">8 Notizen · zuletzt gestern</div></div></div>
-    <div class="note"><div class="date"><b>64</b>von 310<br>Seiten</div><div><div class="ref">Charles Spurgeon</div><p style="-webkit-line-clamp:2">Morgen für Morgen</p><div class="bar2"><span style="width:21%"></span></div><div class="meta">3 Notizen · vor 5 Tagen</div></div></div>
+    <div class="note open"><div class="date"></div><div><div class="ref">John Bunyan</div><p style="-webkit-line-clamp:2">Der Weg des Pilgers</p><div class="meta">8 Notizen · zuletzt gestern</div></div></div>
+    <div class="note"><div class="date"></div><div><div class="ref">Charles Spurgeon</div><p style="-webkit-line-clamp:2">Morgen für Morgen</p><div class="meta">3 Notizen · vor 5 Tagen</div></div></div>
     <div class="month">Gelesen</div>
-    <div class="note"><div class="date"><b>✓</b>2026</div><div><div class="ref">C. S. Lewis</div><p style="-webkit-line-clamp:2">Pardon, ich bin Christ</p><div class="meta">14 Notizen</div></div></div>
-    <div class="note"><div class="date"><b>✓</b>2025</div><div><div class="ref">Dietrich Bonhoeffer</div><p style="-webkit-line-clamp:2">Nachfolge</p><div class="meta">21 Notizen</div></div></div>
+    <div class="note"><div class="date">2026</div><div><div class="ref">C. S. Lewis</div><p style="-webkit-line-clamp:2">Pardon, ich bin Christ</p><div class="meta">14 Notizen</div></div></div>
+    <div class="note"><div class="date">2025</div><div><div class="ref">Dietrich Bonhoeffer</div><p style="-webkit-line-clamp:2">Nachfolge</p><div class="meta">21 Notizen</div></div></div>
   </div>
   <div class="fab">Notiz zu Buch</div>
 </div>
