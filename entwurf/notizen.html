@@ -10,9 +10,9 @@
 @font-face{font-family:'Literata';font-style:italic;font-weight:400;src:url('../fonts/literata-latin-400-italic.woff2') format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:400;src:url('../fonts/source-sans-3-latin-400-normal.woff2') format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:600;src:url('../fonts/source-sans-3-latin-600-normal.woff2') format('woff2')}
-:root{--paper:#f6f4ef;--sheet:#fff;--ink:#1d2330;--muted:#636a76;--rule:#ddd8ce;--rubric:#8c2f2f;--accent:#2e4057;--on-accent:#fff;--link:#7a5d00;--sun:#c49c00;--gold-soft:#f7efd6;--stage:#e4dfd4;
+:root{--paper:#f6f4ef;--sheet:#fff;--ink:#1d2330;--muted:#636a76;--rule:#ddd8ce;--rubric:#8c2f2f;--accent:#2e4057;--on-accent:#fff;--link:#7a5d00;--sun:#c49c00;--gold-soft:#f7efd6;--icon-gold:#a78100;--stage:#e4dfd4;
 --serif:'Literata',Georgia,serif;--sans:'Source Sans 3',-apple-system,Helvetica,Arial,sans-serif}
-[data-theme=dark]{--paper:#131a26;--sheet:#1b2432;--ink:#e8e3d8;--muted:#9aa2af;--rule:#2c3748;--rubric:#e07a6e;--accent:#d8d0c0;--on-accent:#131a26;--link:#e0b93a;--sun:#d9ae00;--gold-soft:#2e2a1c;--stage:#0b1019}
+[data-theme=dark]{--paper:#131a26;--sheet:#1b2432;--ink:#e8e3d8;--muted:#9aa2af;--rule:#2c3748;--rubric:#e07a6e;--accent:#d8d0c0;--on-accent:#131a26;--link:#e0b93a;--sun:#d9ae00;--gold-soft:#2e2a1c;--icon-gold:#d9ae00;--stage:#0b1019}
 *{box-sizing:border-box;margin:0}
 body{font-family:var(--sans);background:var(--stage);color:var(--ink);padding:24px 16px 48px;min-height:100vh}
 .bar{max-width:1240px;margin:0 auto 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -28,7 +28,7 @@ figcaption{font-size:13px;color:var(--muted)}
 .top .sub{font-size:13px;color:var(--muted)}
 .top a{font:600 15px var(--sans);color:var(--link)}
 .search{margin:12px 18px 4px;border:1px solid var(--rule);border-radius:12px;background:var(--sheet);padding:10px 14px;color:var(--muted);font-size:15px}
-.scroll{flex:1;overflow:auto;padding:4px 0 90px}
+.scroll{flex:1;overflow:auto;padding:4px 0 150px}
 .month{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:18px 18px 6px}
 .note{display:grid;grid-template-columns:62px 1fr;gap:0 14px;padding:14px 18px;border-bottom:1px solid var(--rule);position:relative}
 .date{border-right:2px solid var(--rule);padding-right:10px;text-align:right;font-size:13px;color:var(--muted);line-height:1.3}
@@ -60,6 +60,11 @@ figcaption{font-size:13px;color:var(--muted)}
 .tpl li{padding:5px 0;border-top:1px solid var(--rule)}
 .tpl li b{color:var(--rubric);font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-right:8px}
 .bar2{height:4px;background:var(--rule);border-radius:2px;margin:8px 0 6px}.bar2 span{display:block;height:100%;background:var(--sun);border-radius:2px}.meta{font-size:13px;color:var(--muted)}
+.nav{position:absolute;left:10px;right:10px;bottom:12px;background:var(--sheet);border:1px solid var(--rule);border-radius:30px;box-shadow:0 4px 18px rgba(0,0,0,.12);display:flex;justify-content:space-around;padding:8px 6px}
+.nav div{flex:1;text-align:center;font:600 12px var(--sans);color:var(--muted);padding:6px 0;border-radius:22px;border:1.5px solid transparent}
+.nav svg{display:block;margin:0 auto 3px;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nav .on{color:var(--ink);border-color:var(--icon-gold)}
+.fab{bottom:92px!important}
 .lead{padding:20px 18px 0;font:400 15px/1.5 var(--serif);color:var(--muted)}
 </style>
 </head>
@@ -84,7 +89,7 @@ figcaption{font-size:13px;color:var(--muted)}
     <div class="month">November 2026</div>
     <div class="note"><div class="date"><b>28</b>Sa<br><i style="color:var(--muted)">☾</i> Abend</div><div><div class="ref">Lesen · Johannes 15,5</div><p>Ohne Ihn kann ich nichts tun. Das ist keine Drohung, sondern eine Einladung.</p></div></div>
   </div>
-  <div class="fab">Neue Notiz</div>
+  <div class="fab">Neue Notiz</div><div class="nav"><div><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 7v7M9 10h6"/></svg>Wort</div><div><svg viewBox="0 0 24 24"><path d="M12 3c2 4 4 6 4 11v6H8v-6c0-5 2-7 4-11z"/></svg>Andacht</div><div><svg viewBox="0 0 24 24"><path d="M4 19h16M12 19l-5-9M12 19l5-9M5 10h14"/><circle cx="12" cy="6" r="2"/></svg>Heute</div><div><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M12 9v6M9 12h6"/></svg>Arena</div><div class="on"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="18" cy="12" r="1"/></svg>Mehr</div></div>
 </div>
 <figcaption>1 · Dein Heft</figcaption>
 </figure>
@@ -132,7 +137,7 @@ figcaption{font-size:13px;color:var(--muted)}
     <div class="note book"><div><div class="ref">C. S. Lewis</div><p style="-webkit-line-clamp:2">Pardon, ich bin Christ</p><div class="meta">14 Notizen</div></div></div>
     <div class="note book"><div><div class="ref">Dietrich Bonhoeffer</div><p style="-webkit-line-clamp:2">Nachfolge</p><div class="meta">21 Notizen</div></div></div>
   </div>
-  <div class="fab">Notiz zu Buch</div>
+  <div class="fab">Notiz zu Buch</div><div class="nav"><div><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 7v7M9 10h6"/></svg>Wort</div><div><svg viewBox="0 0 24 24"><path d="M12 3c2 4 4 6 4 11v6H8v-6c0-5 2-7 4-11z"/></svg>Andacht</div><div><svg viewBox="0 0 24 24"><path d="M4 19h16M12 19l-5-9M12 19l5-9M5 10h14"/><circle cx="12" cy="6" r="2"/></svg>Heute</div><div><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M12 9v6M9 12h6"/></svg>Arena</div><div class="on"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="18" cy="12" r="1"/></svg>Mehr</div></div>
 </div>
 <figcaption>4 · Bücher – Notizen nach Buch gebündelt</figcaption>
 </figure>
