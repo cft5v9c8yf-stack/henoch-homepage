@@ -75,7 +75,7 @@ buch = (hheader('Wort', DATE, back=True) +
                 'Heute · unterwegs') +
         thought('Nicht die Gemeinschaft lieben, die ich mir ausmale, sondern die Brüder, die Gott mir gibt.',
                 f'2. Dez. · S. 24 · {ic("pin", "pinmark")}', quote='Christliche Bruderschaft ist nicht ein Ideal, das wir zu verwirklichen hätten, sondern es ist eine von Gott geschaffene Wirklichkeit in Christus, an der wir teilhaben dürfen.') +
-        thought('Warum ich es lese: Wie leben wir als Hauskreis zusammen?', '27. Nov. · Vesper'))
+        thought('Warum ich es lese: Wie leben wir als Hauskreis zusammen?', '27. Nov. · S. 9'))
 
 
 # ---------- 3 · Die Feder ----------
@@ -112,7 +112,7 @@ SCREENS = [
                'Nur Titel und Autor, keine Zahlen. Oben rechts neu: die Feder neben der Lupe, auf jedem Bildschirm.'),
         hphone(buch, 'Wort', 2, 'Ein Buch',
                'Die Gedanken stehen im Vordergrund, nicht Titel oder Felder. Ein Zitat erscheint wie ein Leitvers in Henoch. '
-               'Darunter nur, wann und wo: Seite, unterwegs oder Vesper.',
+               'Darunter nur Datum und Seite oder „unterwegs“.',
                fab='Gedanke zu diesem Buch'),
         hphone(heute_bg, 'Heute', 3, 'Die Feder',
                'Ein Tipp auf die Feder, egal wo: ein Feld, die Tastatur ist offen, das Mikrofon diktiert. '

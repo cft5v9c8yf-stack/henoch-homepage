@@ -43,7 +43,7 @@ Daraus folgt, was wirklich zählt:
 | **Notizfriedhof.** Was hineingeht, kommt nie zurück. Dann fehlt der Grund zu schreiben. | Wiedervorlage in einem festen Moment des Tages oder der Woche. |
 | **Zu viele Orte.** Etwas in Notizen, etwas im Kalender, etwas in Henoch. Man vertraut keinem. | Ein Ort. |
 | **Druck.** Serien, die reißen, leere Pflichtfelder, Vorlagen wie Hausaufgaben. | Keine Pflichtfelder, keine Serien. Das ist schon Henochs Haltung. |
-| **Kein Anlass.** Ohne festen Platz im Tag schläft das Schreiben ein. | An einen Moment binden, den es schon gibt: die Lesung in der Vesper. |
+| **Kein Anlass.** Ohne festen Platz im Tag schläft das Schreiben ein. | An einen Moment binden, den es schon gibt: abends „Dank und Rückschau“ im Nachtgebet. |
 | **Angst vor Verlust.** Ein Gerät weg, alles weg. | Sicherung, wie in Henoch. |
 
 In einer Befragung zur Selbstaufzeichnung nennen die Befragten als Gründe fürs Aufhören vor allem Mühe, Bequemlichkeit und nachlassendes Interesse. Zu Notiz-Apps selbst gibt es kaum belastbare Studien. Die Gründe oben sind gut begründete Erfahrung, keine gemessenen Zahlen.
@@ -85,17 +85,15 @@ Würde der Entwurf als eigene App kommen, stünde der Mann jeden Abend vor der F
 
 **1. Bücher unter Wort.** Der Umschalter dort wird zu *Bibel · Lehre · Bücher*. Unter Bücher stehen „Ich lese gerade“ und „Gelesen“, je Buch die Gedanken mit Seite und Zitat. Der Aufbau ist der aus dem Entwurf, nur an diesem Ort.
 
-**2. Die Vesper als Anlass.** Sie hat die Lesung aus einem Buch schon. Wer dort ein Buch wählt, bekommt nach der Lesung ein Feld: *Was bleibt?* Der Gedanke landet beim Buch. So entsteht die Gewohnheit aus einem Moment, den es schon gibt, nicht aus einer Erinnerung.
+**2. Die Feder oben neben der Lupe** auf jedem Bildschirm, mit dem Zeichen „Hand mit Feder“. Ein Tipp öffnet ein einziges Feld, die Tastatur ist offen, das Mikrofon der Tastatur diktiert, der Haken sichert. Darunter, wenn du magst: *Zu einem Buch* (die Bücher, die du gerade liest, zum Antippen) und *Bibelstelle*. Nichts davon ist nötig.
 
-**3. Die Feder oben neben der Lupe** auf jedem Bildschirm, mit dem Zeichen „Hand mit Feder“. Ein Tipp öffnet ein einziges Feld, die Tastatur ist offen, das Mikrofon der Tastatur diktiert, der Haken sichert. Darunter, wenn du magst: *Zu einem Buch* (die Bücher, die du gerade liest, zum Antippen) und *Bibelstelle*. Nichts davon ist nötig.
-
-**4. Die Wiedervorlage im Rhythmus.**
+**3. Die Wiedervorlage im Rhythmus.**
 - Abends unter *Dank und Rückschau* stehen die Gedanken des Tages. Ein Tipp: behalten, als Gebetsanliegen in die Gebetskammer, oder einem Buch zuordnen.
 - Im Wochenrückblick kommt ein früherer Gedanke aus einem Buch zurück, einer, ohne Zahl.
 
-**5. Der Rückblick bekommt Bücher** neben der Versesammlung. Die Lupe findet alles.
+**4. Der Rückblick bekommt Bücher** neben der Versesammlung. Die Lupe findet alles.
 
-**6. Predigt** als Feld am *Sonntag dieser Kirchenwoche*: „Aus der Predigt“.
+**5. Predigt** als Feld am *Sonntag dieser Kirchenwoche*: „Aus der Predigt“.
 
 **Zitat von der Buchseite:** Auf iPhone und Android lässt sich Text aus einem Foto schon mit Bordmitteln kopieren. Henoch braucht dafür keine eigene Texterkennung, nur ein Zitatfeld, das Einfügen gut annimmt.
 
@@ -106,7 +104,7 @@ Würde der Entwurf als eigene App kommen, stünde der Mann jeden Abend vor der F
 | Lage | Wo | Wie |
 |---|---|---|
 | Unterwegs kommt ein Gedanke | Feder oben in Henoch | öffnen, Feder, sprechen oder tippen, Haken |
-| Abends im Sessel mit einem Buch | Wort → Bücher oder in der Vesper | Buch, Seite, Zitat, Gedanke |
+| Abends im Sessel mit einem Buch | Wort → Bücher | Buch, Seite, Zitat, Gedanke |
 | Sonntag in der Predigt | Sonntag dieser Kirchenwoche | ein Feld |
 | Stille Zeit | wie bisher | Vers, Doppelfrage |
 | Gebetskampf, Anliegen | Gebetskammer, wie bisher | |
@@ -116,7 +114,7 @@ Ehrlich bleibt: Wer in drei Sekunden etwas festhalten will, ist mit Apple Notize
 ## 7. Nächste Schritte
 
 1. Entscheiden: Integration in Henoch statt eigener App.
-2. Die drei Henoch-Bildschirme ansehen: `henoch-buecher.html` (*Wort → Bücher*, *Ein Buch*, *Die Feder*, erzeugt mit `python3 entwurf/erzeugen-henoch.py entwurf/henoch-buecher.html`). Offen: die Vesper mit „Was bleibt?“ und „Dank und Rückschau“ mit den Gedanken des Tages.
+2. Die drei Henoch-Bildschirme ansehen: `henoch-buecher.html` (*Wort → Bücher*, *Ein Buch*, *Die Feder*, erzeugt mit `python3 entwurf/erzeugen-henoch.py entwurf/henoch-buecher.html`). Offen: „Dank und Rückschau“ mit den Gedanken des Tages. Die Vesper bleibt unverändert.
 3. Mit drei bis fünf Brüdern zwei Wochen ausprobieren, bevor gebaut wird. Leitfrage: Wird die Feder unterwegs benutzt, und kommen die Buchgedanken wieder?
 
 ## Quellen
