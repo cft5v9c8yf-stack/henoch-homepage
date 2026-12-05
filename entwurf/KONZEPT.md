@@ -17,8 +17,8 @@ Allgemeine Notizen gibt es nicht. Was Gott dir beim Bibellesen und im Gebet zeig
 
 ## 2. Was die App können muss
 
-1. **Festhalten in zwei Tipps:** App öffnen, „Erkenntnis festhalten“, schreiben, Haken.
-2. **Wiederfinden:** auf *Heute*, je Buch, über alle Bücher, über die Suche.
+1. **Festhalten in zwei Tipps:** auf *Heute* das Buch antippen, „Erkenntnis zu diesem Buch“, schreiben, Haken. Das Buch ist dann schon gewählt.
+2. **Nachlesen und wiederfinden:** in *Erkenntnisse* alles, was du aus allen Büchern mitgenommen hast, mit der Suche oben; je Buch auf seiner Seite.
 3. **Im Blick behalten,** was du gerade liest, was du dir merken willst und was du noch lesen möchtest.
 
 Alles andere ist zweitrangig.
@@ -35,12 +35,21 @@ Vier Plätze in der Leiste, wie in Henoch:
 - **Bücher:** Regal.
 - **Erkenntnisse:** Seite mit Anführungszeichen.
 - **Mehr:** drei Punkte.
-- Die **Lupe** steht wie in Henoch oben rechts, auf jedem Bildschirm.
-- Unten über der Leiste der Hauptknopf **Erkenntnis festhalten** (auf *Heute* und *Bücher*; auf der Seite eines Buches **Erkenntnis zu diesem Buch**).
+Jeder Platz hat eine Aufgabe:
+
+| Platz | Aufgabe |
+|---|---|
+| Heute | ansehen, wo du stehst |
+| Bücher | deine Bücher ordnen |
+| Erkenntnisse | nachlesen, suchen, schreiben |
+| Mehr | Daten und App |
+
+- **Geschrieben wird an zwei Stellen:** auf der Seite eines Buches (**Erkenntnis zu diesem Buch**) und in *Erkenntnisse* (**Erkenntnis festhalten**). *Heute* und die Bücherliste haben keinen Schreibknopf.
+- Die **Lupe** steht wie in Henoch oben rechts und führt zur Suche in *Erkenntnisse*. Dort steht statt der Lupe gleich das Suchfeld.
 
 ## 4. Heute
 
-Der Start. Eine ruhige Seite, die zeigt, wo du gerade stehst. Von oben nach unten:
+Der Start. Eine ruhige Seite zum Ansehen, nicht zum Schreiben. Sie zeigt, wo du gerade stehst. Von oben nach unten:
 
 1. **Titel und Datum** wie in Henoch („Heute“, „Samstag, 5. Dezember“).
 2. **Leitvers:** „Halte an mit Lesen, mit Ermahnen, mit Lehren, bis ich komme.“ (1. Timotheus 4,13, Luther 1912; vor der Umsetzung noch einmal am Text prüfen).
@@ -72,14 +81,17 @@ Ein Blatt von unten: **Titel**, **Autor**, **Wohin** (*Ich lese gerade* oder *Me
 
 ## 6. Erkenntnisse
 
-- Alle Erkenntnisse über alle Bücher. Umschalter **Nach Datum · Nach Buch**.
-- **Nach Datum:** nach Monat, wie der Rückblick in Henoch; je Zeile Titel, darunter Buch und Seite. Angeheftete tragen eine kleine goldene Nadel.
-- **Nach Buch:** dieselben Erkenntnisse unter dem kleinen Umschlag ihres Buches.
-- Mehr Ordnung braucht es nicht: keine Ordner, keine Schlagworte.
+Deine Sammlung. Ein Buch zeigt, was *ein* Buch dir gegeben hat. Erkenntnisse zeigt, was du aus *allen* Büchern mitgenommen hast, über die Monate hinweg. Hier liest du nach, was Gott dir durch Bücher gezeigt hat; hier merkst du, dass Bonhoeffer und Bunyan vom selben reden.
+
+- Oben das **Suchfeld**, darunter alle Erkenntnisse nach Monat, die neueste oben.
+- Die Erkenntnisse stehen **ganz zu lesen** da, nicht als Titelliste: das Zitat kursiv mit goldenem Anführungszeichen, darunter dein Gedanke, darunter klein Buch, Seite und Titel. Eigene Gedanken ohne Zitat stehen mit ihrem Titel. Angeheftete tragen eine kleine goldene Nadel.
+- Ein Tipp öffnet die Erkenntnis ruhig gesetzt wie eine Buchseite; oben anheften, exportieren und mehr.
+- Unten der Knopf **Erkenntnis festhalten**.
+- Mehr Ordnung braucht es nicht: keine Ordner, keine Schlagworte, kein Umschalter „nach Buch“ (das zeigt die Seite des Buches).
 
 ## 7. Suchen
 
-Die Lupe oben rechts. Sie findet in Titeln, Zitaten, Gedanken, Bibelstellen, Büchern und Autoren, zeigt Erkenntnisse und Bücher getrennt und markiert die Fundstelle golden.
+Das Suchfeld oben in *Erkenntnisse*; die Lupe auf den anderen Bildschirmen führt dorthin. Es findet in Titeln, Zitaten, Gedanken, Bibelstellen, Büchern und Autoren, zeigt Erkenntnisse und Bücher getrennt und markiert die Fundstelle golden.
 
 ## 8. Mehr
 
@@ -94,7 +106,7 @@ Aufgebaut wie „App und Daten“ in Henoch, als Kacheln:
 
 Eine ganze Schreibseite, kein Formular. Einzelheiten in `entwurf/erfassen.html`.
 
-- **Oben:** Schließen links, in der Mitte das Buch als Pille, rechts der goldene Haken. Vorgewählt ist das Buch, in dem du zuletzt geschrieben hast, oder das Buch, aus dem du kommst. Ein Tipp auf die Pille öffnet „Zu welchem Buch?“ mit Suche, *Ich lese gerade*, *Merkliste* und „Neues Buch“.
+- **Oben:** Schließen links, in der Mitte das Buch als Pille, rechts der goldene Haken. Kommst du von einem Buch, ist es vorgewählt; aus *Erkenntnisse* ist es das Buch, in dem du zuletzt geschrieben hast. Ein Tipp auf die Pille öffnet „Zu welchem Buch?“ mit Suche, *Ich lese gerade*, *Merkliste* und „Neues Buch“.
 - **Die Seite:** Papier, keine Kästen. Das Datum klein, darunter ein großer **Titel**, darunter der Text. Der Cursor steht sofort im Text.
 - **Zitat aus dem Buch:** ein eigener Block, gesetzt wie eine Buchseite: großes goldenes Anführungszeichen am Rand, kursiv, die **Seite** klein in Gold darunter. Die zuletzt notierte Seite erscheint auf *Heute*.
 - **Bibelstellen:** frei getippt, in Gold; am Ende der fertigen Erkenntnis gesammelt.
@@ -131,6 +143,8 @@ Allgemeine Notizen, Erinnerungen an frühere Erkenntnisse, Zitat abfotografieren
 6. **Zeichen:** die Hand mit der goldenen Feder, wie entwickelt.
 7. **Schreibseite** statt Formular, mit Textstil und Textmarker (`erfassen.html`).
 8. **Vier Plätze in der Leiste:** Heute (mit dem Zeichen der App), Bücher, Erkenntnisse, Mehr. Heute zeigt, was du liest, was angeheftet ist und deine Merkliste.
+9. **Heute ist zum Ansehen da:** kein Schreibknopf. Geschrieben wird in einem Buch und in *Erkenntnisse*.
+10. **Erkenntnisse ist die Sammlung** zum Nachlesen, mit der Suche oben (Vorschlag, noch zu bestätigen).
 
 ## 14. Offen
 

@@ -152,29 +152,34 @@ buch = (header('Bücher', back=True, sub=None) +
         '<p class="qc-src">S. 17 · 29. November</p></div>')
 
 # ================================================================ Erkenntnisse
-swipe = ('<div class="sw r"><div class="under"><div class="act">' + ic('pin') + '<span>Anheften</span></div></div>' +
-         entry('Christian lässt die Last am Kreuz', 'Die Pilgerreise · S. 48') + '</div>')
-erk = (header('Erkenntnisse') + seg(['Nach Datum', 'Nach Buch'], 'Nach Datum', 'fit') +
+# Die Sammlung: alles, was du aus allen Büchern mitgenommen hast, ganz zu lesen,
+# mit der Suche oben. Hier und in einem Buch wird geschrieben.
+SEARCH_PH = (f'<div class="in search-in sf ph">{ic("search")}Erkenntnisse durchsuchen</div>')
+erk = (header('Erkenntnisse', search=False) + SEARCH_PH +
        '<p class="month first">Dezember</p>' +
-       entry('Das Wunschbild muss zerbrechen', 'Gemeinsames Leben · S. 26', pinned=True) +
-       swipe +
-       entry('Gehorsam kommt vor dem Verstehen', 'Nachfolge · S. 61') +
-       '<p class="month">November</p>' +
-       entry('Gemeinschaft ist Geschenk', 'Gemeinsames Leben · S. 17') +
-       entry('Der Weg ist schmal', 'Die Pilgerreise · S. 71', pinned=True))
+       qcard(QUOTE, 'Gemeinsames Leben · S. 26 · Das Wunschbild muss zerbrechen',
+             own='Ich liebe oft mein Bild vom Hauskreis mehr als die Männer, die Gott mir gegeben hat.') +
+       qcard('Christian lief, bis er zu einem Kreuz kam; da fiel die Last von seinen Schultern.',
+             'Die Pilgerreise · S. 48', pinned=False,
+             own='Nicht ich lege die Last ab. Sie fällt am Kreuz.'))
 
-nachbuch = (header('Erkenntnisse') + seg(['Nach Datum', 'Nach Buch'], 'Nach Buch', 'fit') +
-            '<div class="grpb">' + cover('Gemeinsames Leben') + '<b>Gemeinsames Leben</b></div>' +
-            entry('Das Wunschbild muss zerbrechen', 'S. 26 · 5. Dezember', pinned=True) +
-            entry('Gemeinschaft ist Geschenk', 'S. 17 · 29. November') +
-            '<div class="grpb">' + cover('Die Pilgerreise') + '<b>Die Pilgerreise</b></div>' +
-            entry('Christian lässt die Last am Kreuz', 'S. 48 · 1. Dezember') +
-            entry('Der Weg ist schmal', 'S. 71 · 24. November', pinned=True))
+erk2 = ('<div class="scrollup">' + header('Erkenntnisse', search=False) + SEARCH_PH +
+        '<div class="qc plain"><p class="qc-title">Gehorsam kommt vor dem Verstehen</p>'
+        '<p class="qc-own">Nicht erst alles begreifen wollen. Den nächsten Schritt tun, den ich schon kenne.</p>'
+        '<p class="qc-src">Nachfolge · S. 61 · 2. Dezember</p></div>'
+        '<p class="month">November</p>' +
+        '<div class="qc plain"><p class="qc-title">Gemeinschaft ist Geschenk</p>'
+        '<p class="qc-own">Nicht selbstverständlich. Dankbar sein für die Brüder am Dienstag.</p>'
+        '<p class="qc-src">Gemeinsames Leben · S. 17 · 29. November</p></div>' +
+        qcard('Der Weg ist schmal, aber er führt hinauf.', 'Die Pilgerreise · S. 71') + '</div>')
+
+import re as _re
+FERTIG = _re.sub(r'<nav.*?</nav>', lambda m: nav('Erkenntnisse'), E.fertig, flags=_re.S)
 
 # ================================================================ Suche
-suche = (header('Suchen', back=True, search=False, sub=None) +
-         '<div class="in search-in">Gemeinschaft<span class="caret"></span></div>'
-         '<p class="lbl">Erkenntnisse</p>' +
+suche = (header('Erkenntnisse', search=False) +
+         f'<div class="in search-in sf">{ic("search")}Gemeinschaft<span class="caret"></span></div>'
+         '<p class="lbl">2 Erkenntnisse</p>' +
          entry('Das Wunschbild muss zerbrechen', '„… christlichen <mark>Gemeinschaft</mark> mehr liebt …“', cls='first') +
          entry('<mark>Gemeinschaft</mark> ist Geschenk', 'Gemeinsames Leben · S. 17') +
          '<p class="lbl">Bücher</p><div class="list">' + book_row('Gemeinsames Leben') + '</div>')
@@ -211,17 +216,17 @@ SCREENS = [
         phone(heute, 'Heute', 1, 'Heute',
               'Der Start, mit dem Zeichen der App als Symbol, wie das Logo in Henoch. Oben der Leitvers, darunter die Bücher, '
               'die du gerade liest, als Umschläge zum Wischen, mit der zuletzt notierten Seite. '
-              'Ein Tipp auf ein Buch öffnet es; der Knopf unten schreibt sofort.', fab='Erkenntnis festhalten'),
+              'Ein Tipp auf ein Buch öffnet es, und dort schreibst du.'),
         phone(heute2, 'Heute', 2, 'Heute, weiter unten',
               'Angeheftet: was du dir merken willst, als Zitat mit Quelle. Darunter die Merkliste: '
-              'was du lesen möchtest, mit einer kurzen Notiz, z. B. wer es empfohlen hat.', fab='Erkenntnis festhalten'),
+              'was du lesen möchtest, mit einer kurzen Notiz, z. B. wer es empfohlen hat. Heute ist zum Ansehen da, nicht zum Schreiben.'),
         phone(erster, None, 3, 'Beim ersten Öffnen',
               'Kein leerer Bildschirm, sondern eine Frage. Ein Buch anlegen, und Heute füllt sich.', bare=True),
     ]),
     ('Bücher', [
         phone(buecher, 'Bücher', 4, 'Bücher',
               'Umschalter wie in Henoch: Ich lese gerade, Merkliste, Gelesen. Jedes Buch bekommt einen schlichten Umschlag '
-              'in den Farben von Henoch, damit du es mit einem Blick erkennst.', fab='Erkenntnis festhalten'),
+              'in den Farben von Henoch, damit du es mit einem Blick erkennst.'),
         phone(gelesen, 'Bücher', 5, 'Gelesen',
               'Die gelesenen Bücher nach Jahr, mit dem Monat, in dem du sie beendet hast. Keine Zahlen, keine Statistik.'),
         phone(buch, 'Bücher', 6, 'Ein Buch',
@@ -238,16 +243,20 @@ SCREENS = [
         phone(buecher, 'Bücher', 9, 'Neues Buch',
               'Titel, Autor und wohin es gehört. Dazu eine kurze Notiz, wenn du magst.', overlay=neu),
     ]),
-    ('Erkenntnisse, Suche, Mehr', [
+    ('Erkenntnisse und Mehr', [
         phone(erk, 'Erkenntnisse', 10, 'Erkenntnisse',
-              'Alle Erkenntnisse nach Monat, je zwei Zeilen: Titel, Buch und Seite. '
-              'Nach rechts wischen heftet an (hier gezeigt), nach links löscht.'),
-        phone(nachbuch, 'Erkenntnisse', 11, 'Nach Buch',
-              'Derselbe Bestand, nach Büchern gruppiert. Mehr Ordnung braucht es nicht: keine Ordner, keine Schlagworte.'),
-        phone(suche, 'Erkenntnisse', 12, 'Suchen',
-              'Die Lupe oben rechts, auf jedem Bildschirm. Sie findet in Titeln, Zitaten, Gedanken, Bibelstellen, '
-              'Büchern und Autoren und markiert die Fundstelle.'),
-        phone(mehr, 'Mehr', 13, 'Mehr',
+              'Deine Sammlung: was du aus allen Büchern mitgenommen hast, ganz zu lesen, die neueste oben, nach Monat. '
+              'Hier liest du nach, was Gott dir durch Bücher gezeigt hat. Oben die Suche, unten der Knopf zum Schreiben.',
+              fab='Erkenntnis festhalten'),
+        phone(erk2, 'Erkenntnisse', 11, 'Weiter unten',
+              'Erkenntnisse mit Zitat tragen das goldene Anführungszeichen, eigene Gedanken stehen mit Titel. '
+              'Ein Tipp öffnet die Erkenntnis wie eine Buchseite.', fab='Erkenntnis festhalten'),
+        phone(FERTIG, None, 12, 'Eine Erkenntnis',
+              'Ruhig gesetzt wie eine Seite. Oben anheften, exportieren und mehr.', bare=True),
+        phone(suche, 'Erkenntnisse', 13, 'Suchen',
+              'Das Feld oben in Erkenntnisse; die Lupe auf den anderen Bildschirmen führt hierher. '
+              'Sie findet in Titeln, Zitaten, Gedanken, Bibelstellen, Büchern und Autoren.'),
+        phone(mehr, 'Mehr', 14, 'Mehr',
               'Aufgebaut wie „App und Daten“ in Henoch. Alles bleibt auf dem Gerät, Mitnehmen über die Sicherung.'),
     ]),
 ]
@@ -321,6 +330,9 @@ EXTRA = E.EXTRA + r"""
 .sheet .seg.fit{margin-top:0}
 .sheet .in.ph{color:var(--muted)}
 .search-in{margin-top:18px}
+.sf{display:flex;align-items:center;gap:10px}
+.sf .i{width:20px;height:20px;color:var(--muted)}
+.in.ph{color:var(--muted)}
 .sw.r .entry{padding-right:114px}
 .sw.r .entry h3{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .motto{text-align:center;font:italic 400 14px var(--serif);color:var(--link);margin-top:26px}
