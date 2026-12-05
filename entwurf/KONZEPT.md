@@ -54,11 +54,12 @@ Jeder Platz hat eine Aufgabe:
 
 Der Start. Eine ruhige Seite zum Ansehen, ohne großen Schreibknopf; oben rechts neben der Lupe das kleine Schreib-Symbol. Sie zeigt, wo du gerade stehst. Von oben nach unten:
 
-1. **Titel und Datum** wie in Henoch („Heute“, „Samstag, 5. Dezember“).
+1. **Titel und Datum** wie in Henoch („Heute“, „Samstag, 5. Dezember 2026“). Nur Heute nennt das Jahr, wie in Henoch.
 2. **Vers:** „Derselbe Baruch schrieb in ein Buch aus dem Munde Jeremia's alle Reden des HERRN, die er zu ihm geredet hatte.“ (Jeremia 36,4, Luther 1912). Gesetzt wie in Henoch die Verse über einem Bereich: klein, kursiv, mit feiner Linie links und der Stelle in Gold. Der Name der App steht nicht auf Heute, wie in Henoch; erklärt wird er unter *Mehr* in „Über Baruch“. (Vorher stand hier 1. Timotheus 4,13, auch am Text geprüft.)
 3. **Ich lese gerade:** die Bücher als Karten nebeneinander, zum Wischen. Je Karte Umschlag, Titel, Autor und die zuletzt notierte Seite („Zuletzt S. 26, heute“). Ein Tipp öffnet das Buch.
-4. **Angeheftet:** die Erkenntnisse, die du dir merken willst, als Zitatkarten mit Buch und Seite. Rechts „Alle“.
-5. **Merkliste:** die ersten drei Bücher, die du lesen möchtest, mit der kurzen Notiz, z. B. „Empfohlen von Thomas“. Rechts „Alle“ führt zum Platz *Merkliste*.
+4. **Zuletzt festgehalten:** die drei neuesten Erkenntnisse, die nicht angeheftet sind, als Zitatkarten. Das Neueste, keine Erinnerung an Altes. Rechts „Alle“ führt zu *Erkenntnisse*.
+5. **Angeheftet:** die Erkenntnisse, die du dir merken willst, als Zitatkarten mit Buch und Seite. Rechts „Alle“.
+6. **Merkliste:** die ersten drei Bücher, die du lesen möchtest, mit der kurzen Notiz, z. B. „Empfohlen von Thomas“. Rechts „Alle“ führt zum Platz *Merkliste*.
 
 Keine Zahlen, keine Ziele, kein „Du hast drei Tage nicht gelesen“.
 
