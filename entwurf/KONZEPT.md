@@ -1,4 +1,4 @@
-# Henoch Lesen – Konzept
+# Baruch – Konzept
 
 Arbeitstitel. Stand: 5. Dezember 2026. Ersetzt das Konzept der Notiz-App vom 4. Dezember.
 
@@ -144,7 +144,7 @@ Allgemeine Notizen, Erinnerungen an frühere Erkenntnisse, Zitat abfotografieren
 
 ## 13. Entschieden am 5. Dezember 2026
 
-1. **Name:** Arbeitstitel „Henoch Lesen“ bleibt vorerst. Der endgültige Name ist noch zu finden.
+1. **Name:** **Baruch** (Arbeitstitel war „Henoch Lesen“). Baruch war der Schreiber Jeremias: „Derselbe Baruch schrieb in ein Buch aus dem Munde Jeremia's alle Reden des HERRN, die er zu ihm geredet hatte.“ (Jeremia 36,4, Luther 1912). Wie Henoch ein Mensch aus der Bibel; er hält fest, was ihm wichtig gesagt wurde. Datenbank und Sicherung behalten intern den Namen `henoch-lesen`.
 2. **Möchte ich lesen** kommt als dritter Stand dazu. In der App heißt er kurz **Merkliste**.
 3. **Zitat abfotografieren:** noch nicht.
 4. **Erinnerung an frühere Erkenntnisse:** nicht.
@@ -157,5 +157,4 @@ Allgemeine Notizen, Erinnerungen an frühere Erkenntnisse, Zitat abfotografieren
 
 ## 14. Offen
 
-1. Der endgültige **Name**.
-2. Ob die Umschläge so schlicht bleiben oder du die Farbe je Buch selbst wählen darfst.
+1. Ob die Umschläge so schlicht bleiben oder du die Farbe je Buch selbst wählen darfst.
