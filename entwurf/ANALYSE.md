@@ -1,5 +1,7 @@
 # Notiz-App oder Henoch? – Vergleich und Empfehlung
 
+> **Überholt am 5. Dezember 2026.** Der Einbau in Henoch (1.46) wurde in der Vorschau getestet und wieder herausgenommen: Henoch wurde zu voll, der Weg zu lang. Entschieden ist jetzt eine eigene, kleine App nur für Erkenntnisse aus Büchern, ohne allgemeine Notizen. Siehe `KONZEPT.md`. Der Vergleich mit den anderen Apps unten gilt weiter.
+
 Stand: 4. Dezember 2026. Gehört zu `KONZEPT.md` und `notizen.html`.
 
 ## Kurz
