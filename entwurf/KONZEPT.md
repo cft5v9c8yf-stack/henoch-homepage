@@ -55,7 +55,7 @@ Jeder Platz hat eine Aufgabe:
 Der Start. Eine ruhige Seite zum Ansehen, ohne großen Schreibknopf; oben rechts neben der Lupe das kleine Schreib-Symbol. Sie zeigt, wo du gerade stehst. Von oben nach unten:
 
 1. **Titel und Datum** wie in Henoch („Heute“, „Samstag, 5. Dezember“).
-2. **Leitvers:** „Halte an mit Lesen, mit Ermahnen, mit Lehren, bis ich komme.“ (1. Timotheus 4,13, Luther 1912; vor der Umsetzung noch einmal am Text prüfen).
+2. **Leitvers:** „Halte an mit Lesen, mit Ermahnen, mit Lehren, bis ich komme.“ (1. Timotheus 4,13, Luther 1912; am 5. Dezember 2026 Wort für Wort am Text geprüft).
 3. **Ich lese gerade:** die Bücher als Karten nebeneinander, zum Wischen. Je Karte Umschlag, Titel, Autor und die zuletzt notierte Seite („Zuletzt S. 26, heute“). Ein Tipp öffnet das Buch.
 4. **Angeheftet:** die Erkenntnisse, die du dir merken willst, als Zitatkarten mit Buch und Seite. Rechts „Alle“.
 5. **Merkliste:** die ersten drei Bücher, die du lesen möchtest, mit der kurzen Notiz, z. B. „Empfohlen von Thomas“. Rechts „Alle“ führt zum Platz *Merkliste*.
