@@ -50,22 +50,19 @@ In der Mitte steht das Zeichen der App, die Hand mit der goldenen Feder, so wie 
 
 Sicherung, Export, Sicherung einspielen, Alles löschen, Farbschema, App installieren. Unten die vier Solas.
 
-## 4. Eine Erkenntnis
+## 4. Eine Erkenntnis festhalten
 
-Ein Blatt, das von unten kommt, wie in Henoch:
+Eine ganze Schreibseite, kein Formular. Entwurf: `entwurf/erfassen.html` (erzeugt mit `python3 entwurf/erzeugen-erfassen.py entwurf/erfassen.html`).
 
-| Feld | |
-|---|---|
-| **Buch** | vorgewählt, wenn du vom Buch kommst; sonst die Bücher, die du gerade liest, zum Antippen |
-| **Zitat** | wörtlich aus dem Buch, wenn du magst |
-| **Seite** | wenn du magst |
-| **Was ich mitnehme** | dein Gedanke |
-| **Bibelstelle** | wenn du magst, frei getippt |
-
-- Kein Feld ist Pflicht, aber eines von Zitat oder Gedanke muss beschrieben sein.
-- Jede Erkenntnis gehört zu einem Buch. Lose Gedanken gibt es nicht.
-- Der goldene Haken speichert. Das Blatt steht über der Tastatur.
-- Formatierung: fett, kursiv, Liste. Mehr nicht.
+- **Oben:** Schließen links, in der Mitte das Buch als Pille (vorgewählt; ein Tipp öffnet „Zu welchem Buch?“ mit Suche, *Ich lese gerade*, *Möchte ich lesen* und „Neues Buch“), rechts der goldene Haken.
+- **Die Seite:** Papier, keine Kästen. Das Datum klein, darunter ein großer **Titel**, darunter der Text. Der Cursor steht sofort im Text.
+- **Zitat aus dem Buch:** ein eigener Block, gesetzt wie eine Buchseite: großes goldenes Anführungszeichen am Rand, kursiv, die **Seite** klein in Gold darunter.
+- **Bibelstellen:** frei getippt, in Gold; am Ende der fertigen Erkenntnis gesammelt.
+- **Leiste über der Tastatur**, immer in Reichweite des Daumens: Aa · fett · kursiv · Textmarker · Liste · Zitat · Bibelstelle · Tastatur ausblenden.
+- **Aa** öffnet anstelle der Tastatur den **Textstil**: Titel, Überschrift, Text, Zitat; fett, kursiv, unterstrichen, Textmarker; Aufzählung, Nummern; einrücken; Bibelstelle, Seite. Was an der Schreibstelle gilt, ist gold umrandet.
+- **Textmarker** in Gold, wie die Farbstifte in der gedruckten Bibel.
+- Kein Feld ist Pflicht. Jede Erkenntnis gehört zu einem Buch. Es wird beim Schreiben laufend gesichert.
+- **Fertig:** Die Erkenntnis steht ruhig wie eine Buchseite da; oben anheften, exportieren und mehr.
 
 ## 5. Gesten
 
@@ -82,7 +79,7 @@ Ein Blatt, das von unten kommt, wie in Henoch:
 
 ## 7. Bewusst weggelassen
 
-Allgemeine Notizen, Erinnerungen an frühere Erkenntnisse, Zitat abfotografieren, Brücke zu Henoch (die Verbindung ist allein die Gestaltung), Gedanken ohne Buch, Notizen zu Bibel und Predigt (das macht Henoch), Ordner, Schlagworte, Archiv, Überschriften und Tabellen im Text, Seitenzahl und Fortschritt eines Buches, Cover, Statistik, Teilen, Konto.
+Allgemeine Notizen, Erinnerungen an frühere Erkenntnisse, Zitat abfotografieren, Brücke zu Henoch (die Verbindung ist allein die Gestaltung), Gedanken ohne Buch, Notizen zu Bibel und Predigt (das macht Henoch), Ordner, Schlagworte, Archiv, Tabellen, Farben und Schriftgrößen im Text, Seitenzahl und Fortschritt eines Buches, Cover, Statistik, Teilen, Konto.
 
 ## 8. Entschieden am 5. Dezember 2026
 
