@@ -25,15 +25,16 @@ Alles andere ist zweitrangig.
 
 ## 3. Aufbau
 
-Vier Plätze in der Leiste, wie in Henoch:
+Fünf Plätze in der Leiste, wie in Henoch: Heute in der Mitte, Mehr rechts.
 
 ```
-[ Heute ] · Bücher · Erkenntnisse · Mehr
+Bücher · Erkenntnisse · [ Heute ] · Merkliste · Mehr
 ```
 
 - **Heute** trägt als Symbol das Zeichen der App, die Hand mit der goldenen Feder, so wie in Henoch das Logo in der Leiste steht. Hier öffnet die App.
 - **Bücher:** Regal.
 - **Erkenntnisse:** Seite mit Anführungszeichen.
+- **Merkliste:** Lesezeichen.
 - **Mehr:** drei Punkte.
 Jeder Platz hat eine Aufgabe:
 
@@ -42,6 +43,7 @@ Jeder Platz hat eine Aufgabe:
 | Heute | ansehen, wo du stehst |
 | Bücher | deine Bücher ordnen und zu einem Buch schreiben |
 | Erkenntnisse | nachlesen und suchen |
+| Merkliste | festhalten, was du lesen möchtest |
 | Mehr | Daten und App |
 
 - **Geschrieben wird im Buch:** Auf der Seite eines Buches steht unten fest der Knopf **Erkenntnis zu diesem Buch**. Sonst gibt es nirgends einen großen Schreibknopf.
@@ -56,7 +58,7 @@ Der Start. Eine ruhige Seite zum Ansehen, ohne großen Schreibknopf; oben rechts
 2. **Leitvers:** „Halte an mit Lesen, mit Ermahnen, mit Lehren, bis ich komme.“ (1. Timotheus 4,13, Luther 1912; vor der Umsetzung noch einmal am Text prüfen).
 3. **Ich lese gerade:** die Bücher als Karten nebeneinander, zum Wischen. Je Karte Umschlag, Titel, Autor und die zuletzt notierte Seite („Zuletzt S. 26, heute“). Ein Tipp öffnet das Buch.
 4. **Angeheftet:** die Erkenntnisse, die du dir merken willst, als Zitatkarten mit Buch und Seite. Rechts „Alle“.
-5. **Merkliste:** die Bücher, die du lesen möchtest, mit der kurzen Notiz, z. B. „Empfohlen von Thomas“. Rechts „Alle“.
+5. **Merkliste:** die ersten drei Bücher, die du lesen möchtest, mit der kurzen Notiz, z. B. „Empfohlen von Thomas“. Rechts „Alle“ führt zum Platz *Merkliste*.
 
 Keine Zahlen, keine Ziele, kein „Du hast drei Tage nicht gelesen“.
 
@@ -64,7 +66,7 @@ Keine Zahlen, keine Ziele, kein „Du hast drei Tage nicht gelesen“.
 
 ## 5. Bücher
 
-- Oben der Umschalter wie in Henoch: **Ich lese gerade · Merkliste · Gelesen**.
+- Oben der Umschalter wie in Henoch: **Ich lese gerade · Gelesen**. Was du lesen möchtest, steht auf der *Merkliste*.
 - Die Bücher als Zeilen: Umschlag, Titel, Autor, Pfeil. Darunter „Neues Buch“.
 - **Gelesen** ist nach Jahren gruppiert, je Buch mit dem Monat, in dem du es beendet hast („Gelesen im Oktober“).
 - **Umschläge:** Es gibt keine Bilder aus dem Netz. Jedes Buch bekommt einen schlichten Umschlag in einer der Farben von Henoch (Blau, Gold, Grün, Grau, nie Rot), mit dem Titel in der Schrift von Henoch und einem goldenen Strich. So erkennst du ein Buch mit einem Blick.
@@ -76,9 +78,15 @@ Ein Blatt von unten: **Titel**, **Autor**, **Wohin** (*Ich lese gerade* oder *Me
 ### Ein Buch
 
 - Oben großer Umschlag, Titel, Autor; daneben Export (Text oder PDF des Buches) und „Mehr“ (Bearbeiten, Löschen).
-- Darunter der Umschalter *Ich lese gerade · Merkliste · Gelesen*. Wer ein Buch auf *Gelesen* stellt, setzt damit den Monat.
+- Darunter der Umschalter *Ich lese gerade · Merkliste · Gelesen*. Wer ein Buch auf *Gelesen* stellt, setzt damit den Monat. Wer ein Buch von der Merkliste auf *Ich lese gerade* stellt, findet es danach unter *Bücher*.
 - Darunter die Erkenntnisse, die neueste oben, als Karten: das Zitat kursiv mit goldenem Anführungszeichen, darunter dein Gedanke, darunter klein Seite und Titel.
 - Unten fest der Knopf **Erkenntnis zu diesem Buch**.
+
+## 5a. Merkliste
+
+- Ein eigener Platz für die Bücher, die du lesen möchtest, das neueste oben, je Buch mit der Notiz („Empfohlen von Thomas“).
+- Darunter „Buch merken“: dasselbe Blatt wie „Neues Buch“, nur steht *Wohin* schon auf *Merkliste*.
+- Ein Tipp öffnet das Buch. Fängst du an, es zu lesen, stellst du es dort auf *Ich lese gerade*; dann wandert es zu *Bücher*.
 
 ## 6. Erkenntnisse
 
@@ -143,7 +151,7 @@ Allgemeine Notizen, Erinnerungen an frühere Erkenntnisse, Zitat abfotografieren
 5. **Brücke zu Henoch:** keine Datenverbindung. Die Brücke ist das Design: Symbole, Schriftfarben, Schriftarten und Aufbau der Seiten 1:1 wie Henoch.
 6. **Zeichen:** die Hand mit der goldenen Feder, wie entwickelt.
 7. **Schreibseite** statt Formular, mit Textstil und Textmarker (`erfassen.html`).
-8. **Vier Plätze in der Leiste:** Heute (mit dem Zeichen der App), Bücher, Erkenntnisse, Mehr. Heute zeigt, was du liest, was angeheftet ist und deine Merkliste.
+8. **Fünf Plätze in der Leiste, Heute in der Mitte** wie in Henoch: Bücher, Erkenntnisse, Heute (mit dem Zeichen der App), Merkliste, Mehr. Heute zeigt, was du liest, was angeheftet ist und den Anfang deiner Merkliste. Die Merkliste hat ihren eigenen Platz; unter *Bücher* stehen nur *Ich lese gerade* und *Gelesen*.
 9. **Geschrieben wird im Buch** (Bücher, Buch, „Erkenntnis zu diesem Buch“). *Heute* und *Erkenntnisse* haben keinen großen Schreibknopf, nur oben rechts ein kleines Schreib-Symbol, das zuerst nach dem Buch fragt.
 10. **Erkenntnisse ist die Sammlung** zum Nachlesen, mit der Suche oben.
 
