@@ -18,6 +18,7 @@ _spec.loader.exec_module(E)
 I.update({
     'shelf': '<path d="M4 4h4v16H4zM8 4h4v16H8z"/><path d="M13.5 6.2l3.8-1 3.7 13.6-3.8 1z"/>',
     'insight': '<path d="M5 4.5h14v15H5z"/><path d="M8.5 9h1.8v2.2c0 1.2-.6 2-1.8 2.6M13 9h1.8v2.2c0 1.2-.6 2-1.8 2.6"/>',
+    'compose': '<path d="M11.5 4.5H6A1.5 1.5 0 0 0 4.5 6v12A1.5 1.5 0 0 0 6 19.5h12a1.5 1.5 0 0 0 1.5-1.5v-5.5"/><path d="M17.6 3.6l2.8 2.8-8.3 8.3-3.6.8.8-3.6z"/>',
     'down2': '<path d="M12 4v10M8.5 10.5L12 14l3.5-3.5M4.5 15.5V20h15v-4.5"/>',
 })
 
@@ -44,9 +45,12 @@ def nav(active):
     return '<nav class="nav n4">' + ''.join(out) + '</nav>'
 
 
-def header(title, back=False, search=True, sub=DATE):
+def header(title, back=False, search=True, sub=DATE, write=False):
     b = f'<span class="back">{ic("back")}</span>' if back else ''
-    s = f'<span class="search">{ic("search")}</span>' if search else ''
+    w = f'<span class="write" title="Schreiben">{ic("compose")}</span>' if write else ''
+    s = (f'<span class="search">{ic("search")}</span>' if search else '') + w
+    if s:
+        s = f'<span class="hd-acts">{s}</span>'
     d = f'<p class="date">{sub}</p>' if sub else ''
     return f'<header class="hd"><div class="hd-row">{b}<h1>{title}</h1>{s}</div>{d}</header>'
 
@@ -96,7 +100,7 @@ def seg(items, on, cls=''):
 QUOTE = 'Wer seinen Traum von einer christlichen Gemeinschaft mehr liebt als die christliche Gemeinschaft selbst …'
 
 # ================================================================ Heute
-heute = (header('Heute') +
+heute = (header('Heute', write=True) +
          '<blockquote class="verse"><p>Halte an mit Lesen, mit Ermahnen, mit Lehren, bis ich komme.</p>'
          '<cite>1. Timotheus 4,13</cite></blockquote>'
          '<div class="sec"><p class="lbl">Ich lese gerade</p></div>'
@@ -107,7 +111,7 @@ heute = (header('Heute') +
          '<div class="sec"><p class="lbl">Angeheftet</p><span class="all">Alle</span></div>' +
          qcard(QUOTE, 'Gemeinsames Leben · S. 26'))
 
-heute2 = ('<div class="scrollup">' + header('Heute') +
+heute2 = ('<div class="scrollup">' + header('Heute', write=True) +
           '<div class="sec"><p class="lbl">Angeheftet</p><span class="all">Alle</span></div>' +
           qcard(QUOTE, 'Gemeinsames Leben · S. 26') +
           qcard('Der Weg ist schmal, aber er führt hinauf.', 'Die Pilgerreise · S. 71') +
@@ -155,7 +159,7 @@ buch = (header('Bücher', back=True, sub=None) +
 # Die Sammlung: alles, was du aus allen Büchern mitgenommen hast, ganz zu lesen,
 # mit der Suche oben. Hier und in einem Buch wird geschrieben.
 SEARCH_PH = (f'<div class="in search-in sf ph">{ic("search")}Erkenntnisse durchsuchen</div>')
-erk = (header('Erkenntnisse', search=False) + SEARCH_PH +
+erk = (header('Erkenntnisse', search=False, write=True) + SEARCH_PH +
        '<p class="month first">Dezember</p>' +
        qcard(QUOTE, 'Gemeinsames Leben · S. 26 · Das Wunschbild muss zerbrechen',
              own='Ich liebe oft mein Bild vom Hauskreis mehr als die Männer, die Gott mir gegeben hat.') +
@@ -163,7 +167,7 @@ erk = (header('Erkenntnisse', search=False) + SEARCH_PH +
              'Die Pilgerreise · S. 48', pinned=False,
              own='Nicht ich lege die Last ab. Sie fällt am Kreuz.'))
 
-erk2 = ('<div class="scrollup">' + header('Erkenntnisse', search=False) + SEARCH_PH +
+erk2 = ('<div class="scrollup">' + header('Erkenntnisse', search=False, write=True) + SEARCH_PH +
         '<div class="qc plain"><p class="qc-title">Gehorsam kommt vor dem Verstehen</p>'
         '<p class="qc-own">Nicht erst alles begreifen wollen. Den nächsten Schritt tun, den ich schon kenne.</p>'
         '<p class="qc-src">Nachfolge · S. 61 · 2. Dezember</p></div>'
@@ -177,7 +181,7 @@ import re as _re
 FERTIG = _re.sub(r'<nav.*?</nav>', lambda m: nav('Erkenntnisse'), E.fertig, flags=_re.S)
 
 # ================================================================ Suche
-suche = (header('Erkenntnisse', search=False) +
+suche = (header('Erkenntnisse', search=False, write=True) +
          f'<div class="in search-in sf">{ic("search")}Gemeinschaft<span class="caret"></span></div>'
          '<p class="lbl">2 Erkenntnisse</p>' +
          entry('Das Wunschbild muss zerbrechen', '„… christlichen <mark>Gemeinschaft</mark> mehr liebt …“', cls='first') +
@@ -216,7 +220,7 @@ SCREENS = [
         phone(heute, 'Heute', 1, 'Heute',
               'Der Start, mit dem Zeichen der App als Symbol, wie das Logo in Henoch. Oben der Leitvers, darunter die Bücher, '
               'die du gerade liest, als Umschläge zum Wischen, mit der zuletzt notierten Seite. '
-              'Ein Tipp auf ein Buch öffnet es, und dort schreibst du.'),
+              'Ein Tipp auf ein Buch öffnet es, und dort schreibst du. Oben rechts neben der Lupe das kleine Schreib-Symbol für den schnellen Weg.'),
         phone(heute2, 'Heute', 2, 'Heute, weiter unten',
               'Angeheftet: was du dir merken willst, als Zitat mit Quelle. Darunter die Merkliste: '
               'was du lesen möchtest, mit einer kurzen Notiz, z. B. wer es empfohlen hat. Heute ist zum Ansehen da, nicht zum Schreiben.'),
@@ -234,29 +238,33 @@ SCREENS = [
               'Seite und Titel. Oben exportieren (Text oder PDF) und mehr.', fab='Erkenntnis zu diesem Buch'),
     ]),
     ('Festhalten', [
-        phone(E.leer, None, 7, 'Erkenntnis festhalten',
-              'Eine ganze Schreibseite, das Buch schon gewählt, der Cursor im Text. Einzelheiten im Entwurf <code>erfassen.html</code>.',
+        phone(E.leer, None, 7, 'Aus dem Buch',
+              'Der Hauptweg: Bücher, das Buch, „Erkenntnis zu diesem Buch“. Eine ganze Schreibseite, das Buch schon gewählt, '
+              'der Cursor im Text. Einzelheiten im Entwurf <code>erfassen.html</code>.',
               bare=True),
-        phone(E.schreiben, None, 8, 'Schreiben',
+        phone(E.leer, None, 8, 'Über das Schreib-Symbol',
+              'Das kleine Symbol oben rechts auf Heute und Erkenntnisse. Es öffnet die Schreibseite und fragt zuerst: '
+              'Zu welchem Buch? Oben die Bücher, die du gerade liest.', bare=True, overlay=E.buchwahl_sheet.replace('Möchte ich lesen', 'Merkliste')),
+        phone(E.schreiben, None, 9, 'Schreiben',
               'Titel, Zitat mit Seite, dein Text mit Überschrift, Liste, fett und goldenem Textmarker. '
               'Die Werkzeuge liegen über der Tastatur, alles Weitere hinter „Aa“.', bare=True),
-        phone(buecher, 'Bücher', 9, 'Neues Buch',
+        phone(buecher, 'Bücher', 10, 'Neues Buch',
               'Titel, Autor und wohin es gehört. Dazu eine kurze Notiz, wenn du magst.', overlay=neu),
     ]),
     ('Erkenntnisse und Mehr', [
-        phone(erk, 'Erkenntnisse', 10, 'Erkenntnisse',
+        phone(erk, 'Erkenntnisse', 11, 'Erkenntnisse',
               'Deine Sammlung: was du aus allen Büchern mitgenommen hast, ganz zu lesen, die neueste oben, nach Monat. '
-              'Hier liest du nach, was Gott dir durch Bücher gezeigt hat. Oben die Suche, unten der Knopf zum Schreiben.',
-              fab='Erkenntnis festhalten'),
-        phone(erk2, 'Erkenntnisse', 11, 'Weiter unten',
+              'Hier liest du nach, was Gott dir durch Bücher gezeigt hat. Oben die Suche; kein großer Schreibknopf, '
+              'nur das kleine Schreib-Symbol oben rechts.'),
+        phone(erk2, 'Erkenntnisse', 12, 'Weiter unten',
               'Erkenntnisse mit Zitat tragen das goldene Anführungszeichen, eigene Gedanken stehen mit Titel. '
-              'Ein Tipp öffnet die Erkenntnis wie eine Buchseite.', fab='Erkenntnis festhalten'),
-        phone(FERTIG, None, 12, 'Eine Erkenntnis',
+              'Ein Tipp öffnet die Erkenntnis wie eine Buchseite.'),
+        phone(FERTIG, None, 13, 'Eine Erkenntnis',
               'Ruhig gesetzt wie eine Seite. Oben anheften, exportieren und mehr.', bare=True),
-        phone(suche, 'Erkenntnisse', 13, 'Suchen',
+        phone(suche, 'Erkenntnisse', 14, 'Suchen',
               'Das Feld oben in Erkenntnisse; die Lupe auf den anderen Bildschirmen führt hierher. '
               'Sie findet in Titeln, Zitaten, Gedanken, Bibelstellen, Büchern und Autoren.'),
-        phone(mehr, 'Mehr', 14, 'Mehr',
+        phone(mehr, 'Mehr', 15, 'Mehr',
               'Aufgebaut wie „App und Daten“ in Henoch. Alles bleibt auf dem Gerät, Mitnehmen über die Sicherung.'),
     ]),
 ]
@@ -330,6 +338,10 @@ EXTRA = E.EXTRA + r"""
 .sheet .seg.fit{margin-top:0}
 .sheet .in.ph{color:var(--muted)}
 .search-in{margin-top:18px}
+.hd-acts{margin-left:auto;display:flex;align-items:center;gap:18px}
+.hd-acts .search{margin-left:0}
+.hd .write{color:var(--icon-gold);display:flex}
+.hd .write .i{width:25px;height:25px}
 .sf{display:flex;align-items:center;gap:10px}
 .sf .i{width:20px;height:20px;color:var(--muted)}
 .in.ph{color:var(--muted)}
