@@ -1,5 +1,9 @@
 # Changelog Homepage henoch.app
 
+## 3.0.3 – 19. Dezember 2026
+
+- Startseite: Der Knopf „Zu den vier Apps“ ist weg, die Apps folgen direkt darunter. Der Einstieg rückt näher an die Linie, am Rechner und auf dem Handy.
+
 ## 3.0.2 – 19. Dezember 2026
 
 - Anleitung: Die Sonne über dem Fuß hat jetzt auch hier die drei feinen Bögen (die Anleitung hat den Rahmen in ihrem eigenen `<style>`).
