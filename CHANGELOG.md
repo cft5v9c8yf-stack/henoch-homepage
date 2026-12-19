@@ -1,5 +1,13 @@
 # Changelog Homepage henoch.app
 
+## 3.0.3 – 19. Dezember 2026
+
+- Startseite: Der Knopf „Zu den vier Apps“ ist weg, die Apps folgen direkt darunter. Der Einstieg rückt näher an die Linie, am Rechner und auf dem Handy.
+
+## 3.0.2 – 19. Dezember 2026
+
+- Anleitung: Die Sonne über dem Fuß hat jetzt auch hier die drei feinen Bögen (die Anleitung hat den Rahmen in ihrem eigenen `<style>`).
+
 ## 3.0.1 – 19. Dezember 2026
 
 - Alle Seiten laden ihre Stylesheets mit Versionsnummer (`?v=3.0.1`). So holt jeder Browser die neue Gestaltung und nimmt nicht die alte aus dem Zwischenspeicher. Bei der nächsten Änderung an einem Stylesheet die Nummer überall mit anheben.
