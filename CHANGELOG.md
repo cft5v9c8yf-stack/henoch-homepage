@@ -1,5 +1,9 @@
 # Changelog Homepage henoch.app
 
+## 3.1.0 – 19. Dezember 2026
+
+- Neuer Beitrag unter Neuigkeiten: „Ein Weg, vier Apps: das Henoch-Prinzip“ (`neuigkeiten/henoch-prinzip/`). Die vier Apps als Kacheln wie auf der Startseite, zwei nebeneinander, mit Knopf zur Seite der App. Eingetragen im Archiv, auf der Startseite und in der Sitemap.
+
 ## 3.0.6 – 19. Dezember 2026
 
 - Das Prinzip: Schreiber zeigt jetzt wie die anderen drei die Seite „Heute“ (`bild/schreiber-heute.webp`, hell und dunkel) statt einer Predigt.
