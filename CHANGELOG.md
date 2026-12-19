@@ -1,5 +1,9 @@
 # Changelog Homepage henoch.app
 
+## 3.0.1 – 19. Dezember 2026
+
+- Alle Seiten laden ihre Stylesheets mit Versionsnummer (`?v=3.0.1`). So holt jeder Browser die neue Gestaltung und nimmt nicht die alte aus dem Zwischenspeicher. Bei der nächsten Änderung an einem Stylesheet die Nummer überall mit anheben.
+
 ## 3.0.0 – 19. Dezember 2026
 
 Neue Startseite: das Henoch-Prinzip und die vier Apps.

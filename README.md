@@ -1,6 +1,6 @@
 # Henoch – Homepage
 
-Version 3.0.0 · live unter **https://henoch.app**
+Version 3.0.1 · live unter **https://henoch.app**
 
 Die Homepage stellt das Henoch-Prinzip vor („Ein Mann, der mit Gott lebt“) und die vier Apps dazu, in der Reihenfolge Gott, Haus, Gemeinde, Training: Henoch (**https://mein.henoch.app**), Haushalter (**https://haushalter.henoch.app**), Schreiber (**https://schreiber.henoch.app**) und Streiter (**https://streiter.henoch.app**).
 
