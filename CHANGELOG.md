@@ -2,6 +2,7 @@
 
 ## 3.0.4 – 19. Dezember 2026
 
+- Neues Vorschaubild `og.png` für geteilte Links: „Das Henoch-Prinzip“, „Ein Mann, der mit Gott lebt.“, die vier Apps, Sonne mit Bögen auf dem Horizont. Mit Versionsnummer, damit Messenger das neue Bild holen.
 - Symbol im Browser-Tab und auf dem Home-Bildschirm (`favicon.svg`, `apple-touch-icon.png`) jetzt wie in der App Henoch: dunkelblauer Grund, Bögen, Horizont und Weg. Mit Versionsnummer geladen, damit Browser das alte nicht weiter zeigen.
 
 ## 3.0.3 – 19. Dezember 2026
