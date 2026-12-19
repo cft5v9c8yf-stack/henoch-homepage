@@ -1,5 +1,9 @@
 # Changelog Homepage henoch.app
 
+## 3.0.4 – 19. Dezember 2026
+
+- Symbol im Browser-Tab und auf dem Home-Bildschirm (`favicon.svg`, `apple-touch-icon.png`) jetzt wie in der App Henoch: dunkelblauer Grund, Bögen, Horizont und Weg. Mit Versionsnummer geladen, damit Browser das alte nicht weiter zeigen.
+
 ## 3.0.3 – 19. Dezember 2026
 
 - Startseite: Der Knopf „Zu den vier Apps“ ist weg, die Apps folgen direkt darunter. Der Einstieg rückt näher an die Linie, am Rechner und auf dem Handy.
