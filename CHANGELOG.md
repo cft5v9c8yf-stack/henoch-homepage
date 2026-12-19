@@ -1,5 +1,9 @@
 # Changelog Homepage henoch.app
 
+## 2.1.1 – 19. Dezember 2026
+
+- Unterseiten (Neuigkeiten, Archiv, Anleitung, Impressum, Datenschutz): Die Sonne über dem Fuß hat jetzt die drei feinen Bögen wie in den App-Symbolen. Auf dem Handy stehen Sonne und Bögen etwas kleiner.
+
 ## 2.1.0 – 23. November 2026
 
 Startseite: Kurzfilm statt Umschalter.
