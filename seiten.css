@@ -68,7 +68,8 @@
   .telefon.zweites{display:none}
 }
 @media(min-width:900px){
-  .app-kopf{grid-template-columns:6fr 5fr;gap:56px;align-items:center}
+  .app-kopf{grid-template-columns:6fr 5fr;gap:56px;align-items:start}
+  .app-kopf .links{padding-top:clamp(24px,4vw,56px)}
   .funktionen ul{grid-template-columns:1fr 1fr}
   .andere ul{grid-template-columns:repeat(3,1fr)}
   .andere a{grid-template-columns:1fr;align-content:start}
