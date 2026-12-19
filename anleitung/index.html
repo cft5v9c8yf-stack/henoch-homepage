@@ -164,6 +164,8 @@ details.faq p { margin-top: 8px; padding-left: calc(1ch + 10px); }
 .bar-r a { font: 600 1rem/1 var(--sans); color: var(--ink); text-decoration: none; padding: 10px 0; }
 .bar-r a:hover, .bar-r a[aria-current] { text-decoration: underline; text-underline-offset: 5px; }
 .bar-r a[aria-current] { text-decoration-color: var(--sun); text-decoration-thickness: 2px; }
+.bar-r a { white-space: nowrap; }
+@media (max-width: 560px) { .bar-r { gap: 14px; } .bar-r a { font-size: 0.92rem; } }
 footer { padding: 0 0 calc(36px + env(safe-area-inset-bottom)); border-top: 0; font-family: var(--sans); font-size: 0.95rem; color: var(--muted); }
 footer .wrap { max-width: var(--max); margin: 0 auto; padding: 0 max(var(--pad), env(safe-area-inset-right, 0px)) 0 max(var(--pad), env(safe-area-inset-left, 0px)); }
 footer ul { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 0 18px; margin: 0; padding: 18px 0 0; list-style: none; border-top: 1px solid var(--rule); }
@@ -181,7 +183,7 @@ footer a { display: inline-block; padding: 10px 4px 10px 0; color: inherit; }
 <header class="w">
   <nav class="bar" aria-label="Hauptmenü">
     <a class="brand" href="../">Henoch</a>
-    <span class="bar-r"><a href="../anleitung/" aria-current="page">Anleitung</a><a href="../neuigkeiten/">Neuigkeiten</a></span>
+    <span class="bar-r"><a href="../prinzip.html">Das Prinzip</a><a href="../anleitung/" aria-current="page">Anleitung</a><a href="../neuigkeiten/">Neuigkeiten</a></span>
   </nav>
 </header>
 

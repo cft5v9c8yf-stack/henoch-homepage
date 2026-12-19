@@ -33,7 +33,7 @@ main ul{margin:0;padding:0;list-style:none}
 @media(min-width:900px){
   .blick{grid-template-columns:5fr 7fr;gap:56px;align-items:start}
   .links{padding-top:28px}
-  .mehr{grid-template-columns:5fr 3.5fr 3.5fr;gap:48px}
+  .mehr{grid-template-columns:1fr;gap:48px}
 }
 
 /* Kurzfilm: hell und dunkel je ein Video, nur eines ist sichtbar */

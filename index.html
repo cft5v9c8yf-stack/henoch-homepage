@@ -1,96 +1,147 @@
 <!doctype html>
-<!-- Henoch Homepage 2.1.1 -->
+<!-- Henoch Homepage 3.0.0 -->
 <html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Henoch – Mit Gott durch den Tag</title>
-  <meta name="description" content="Henoch ist ein Begleiter für Männer, die ihren Tag mit Gott beginnen und beschließen wollen: mit Gebet am Morgen und am Abend, mit Gottes Wort und mit dem Katechismus.">
+  <title>Henoch – Ein Mann, der mit Gott lebt</title>
+  <meta name="description" content="Das Henoch-Prinzip: ein Mann, der mit Gott lebt. Vier Apps für dein Leben mit Gott, dein Haus, deinen Dienst in der Gemeinde und dein Training: Henoch, Haushalter, Schreiber und Streiter.">
   <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#131A26" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="canonical" href="https://henoch.app/">
-
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="Henoch">
-  <meta property="og:title" content="Henoch – Mit Gott durch den Tag">
-  <meta property="og:description" content="Henoch ist ein Begleiter für Männer, die ihren Tag mit Gott beginnen und beschließen wollen: mit Gebet am Morgen und am Abend, mit Gottes Wort und mit dem Katechismus.">
+  <meta property="og:title" content="Henoch – Ein Mann, der mit Gott lebt">
+  <meta property="og:description" content="Das Henoch-Prinzip: ein Mann, der mit Gott lebt. Vier Apps für dein Leben mit Gott, dein Haus, deinen Dienst in der Gemeinde und dein Training: Henoch, Haushalter, Schreiber und Streiter.">
   <meta property="og:url" content="https://henoch.app/">
   <meta property="og:image" content="https://henoch.app/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Henoch – Mit Gott durch den Tag. Die Sonne über dem Horizont und ein Weg, der zu ihr führt.">
+  <meta property="og:image:alt" content="Henoch – Die Sonne über dem Horizont und ein Weg, der zu ihr führt.">
   <meta name="twitter:card" content="summary_large_image">
-
   <link rel="preload" href="fonts/literata-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="startseite.css">
-  <!-- Kurzfilm nach Tageszeit: 6 bis 18 Uhr hell, sonst dunkel (Ortszeit des Geräts). Ohne JavaScript entscheidet der Farbmodus. -->
-  <script>(function(h){document.documentElement.dataset.film=h>=6&&h<18?"hell":"dunkel"})(new Date().getHours())</script>
-</head>
+  <link rel="stylesheet" href="prinzip.css">
+  <link rel="stylesheet" href="seiten.css">
+  </head>
 <body class="vb">
 
 <header class="w">
   <nav class="bar" aria-label="Hauptmenü">
     <a class="brand" href="./">Henoch</a>
-    <span class="bar-r"><a href="anleitung/">Anleitung</a><a href="neuigkeiten/">Neuigkeiten</a></span>
+    <span class="bar-r"><a href="prinzip.html">Das Prinzip</a><a href="anleitung/">Anleitung</a><a href="neuigkeiten/">Neuigkeiten</a></span>
   </nav>
 </header>
+<nav class="wechsel w" aria-label="Die vier Apps"><a href="henoch.html"><img src="app/henoch.png" alt="" width="28" height="28"><span>Henoch</span></a><a href="haushalter.html"><img src="app/haushalter.png" alt="" width="28" height="28"><span>Haushalter</span></a><a href="schreiber.html"><img src="app/schreiber.png" alt="" width="28" height="28"><span>Schreiber</span></a><a href="streiter.html"><img src="app/streiter.png" alt="" width="28" height="28"><span>Streiter</span></a></nav>
 
 <main class="w">
-  <div class="blick">
+  <!-- Einstieg: das Henoch-Prinzip, nur Text -->
+  <div class="blick blick-text">
     <div class="links">
-      <h1><span class="sr">Henoch – </span>Mit Gott durch den Tag.</h1>
-      <p class="sub">Gebet am Morgen und am Abend, Gottes Wort und der Katechismus – geordnet, dort, wo Gott dich hingestellt hat.</p>
-      <!-- Adresse der App: steht nur hier -->
-      <p><a class="button" href="https://mein.henoch.app/">Henoch öffnen</a></p>
-      <div class="inst">
-        <h2 id="installieren">So installierst du Henoch</h2>
-        <ul class="steps-2">
-        <li><h4>iPhone</h4><p>Henoch in Safari öffnen, auf „Teilen“ tippen, dann „Zum Home-Bildschirm“ und „Hinzufügen“.</p></li>
-        <li><h4>Android</h4><p>Henoch in Chrome öffnen, das Menü (⋮) öffnen, dann „App installieren“ oder „Zum Startbildschirm hinzufügen“.</p></li>
-      </ul>
-      </div>
+      <p class="kicker">Das Henoch-Prinzip</p>
+      <h1><span class="sr">Henoch – </span>Ein Mann, der mit Gott lebt.</h1>
+      <p class="sub">In allem, was Gott ihm anvertraut hat: an jedem Tag im Gebet, in seinem Haus, in seinem Dienst in der Gemeinde und beim Training.</p>
+      <p><a class="button" href="#prinzip">Zu den vier Apps</a></p>
     </div>
-    <!-- Film: hell und dunkel je ein eigenes Video; welches sichtbar ist, entscheidet die Tageszeit (Skript im Kopf). Lädt erst beim Abspielen. Nur Musik, kein Text. -->
-    <div class="film">
-      <div class="film-bild">
-      <video class="film-hell" controls playsinline preload="none" poster="film/henoch-30s.jpg" width="720" height="1280" aria-label="Henoch in 30 Sekunden: Dein Tag, dein Gebetbuch, dein Leseplan, dein Sonntag">
-        <source src="film/henoch-30s.mp4" type="video/mp4">
-      </video>
-      <video class="film-dunkel" controls playsinline preload="none" poster="film/henoch-30s-dunkel.jpg" width="720" height="1280" aria-label="Henoch in 30 Sekunden: Dein Tag, dein Gebetbuch, dein Leseplan, dein Sonntag">
-        <source src="film/henoch-30s-dunkel.mp4" type="video/mp4">
-      </video>
-      </div>
+    <div class="rechts">
+      <blockquote class="schrift gross">
+        <p>„Und dieweil er ein göttliches Leben führte, nahm ihn Gott hinweg, und er ward nicht mehr gesehen.“</p>
+        <cite>1. Mose 5,24</cite>
+      </blockquote>
+      <p class="lead kurz">Sein Leben mit Gott trug alles. Darum steht Henoch in der Mitte, um ihn herum drei Begleiter.</p>
+      <p class="lead lang">Als Ehemann, als Vater, als Mann trägst du Verantwortung an vielen Stellen. Wie behältst du dabei den Blick nach oben? Henoch will dir helfen, ein Mann zu werden, der mit Gott lebt. In deinem eigenen Leben mit Gott, aus dem du Kraft für den Tag schöpfst. Als Haushalter für deine Familie oder für dich allein. Als Diener in der Gemeinde. Als Streiter beim Training. Jeder Bereich hat seinen Platz und seine Richtung, und Christus steht immer an erster Stelle.</p>
     </div>
   </div>
 
-  <section class="mehr">
-    <div>
-      <h2 id="was">Was Henoch ist</h2>
-      <p class="lead">Henoch ist ein Begleiter für Männer, die ihren Tag mit Gott beginnen und beschließen wollen: mit Gebet am Morgen und am Abend, mit Gottes Wort und mit dem Katechismus. Die App will kein weiteres Projekt neben Familie, Gemeinde und Arbeit sein, sondern das ordnen, was schon da ist, dort, wo Gott dich hingestellt hat. Der App-Name Henoch geht zurück auf Henoch, der „ein göttliches Leben führte“ (1.&nbsp;Mose&nbsp;5,24), Tag für Tag mit Gott.</p>
+  <section class="prinzip" id="prinzip" aria-labelledby="prinzip-titel">
+    <h2 id="prinzip-titel">Vier Apps, eine gemeinsame Richtung</h2>
+    <p class="unter"><strong>Die Reihenfolge<span class="nur-gross"> ist Absicht</span>:</strong> Gott, Haus, Gemeinde, Training.<span class="nur-gross"> <a href="prinzip.html">Mehr zum Henoch-Prinzip →</a></span></p>
+
+    <ol class="apps">
+      <li class="app mitte">
+        <img src="app/henoch.png" alt="" width="64" height="64">
+        <div>
+          <p class="bereich">Gott · die Mitte</p>
+          <h3><a href="henoch.html">Henoch</a></h3>
+          <p>Gebet am Morgen und am Abend, Gottes Wort, der Katechismus, dein Leseplan und die Gewohnheiten, die du pflegst. Hier beginnt der Tag, und hier endet er.</p>
+          <blockquote class="vers">„… des Morgens deine Gnade und des Nachts deine Wahrheit verkündigen“ <cite>Psalm 92,3</cite></blockquote>
+        </div>
+        <a class="oeffnen" href="https://mein.henoch.app" target="_blank" rel="noopener">Henoch öffnen</a>
+      </li>
+      <li class="app">
+        <img src="app/haushalter.png" alt="" width="64" height="64">
+        <div>
+          <p class="bereich">Haus · Familie</p>
+          <h3><a href="haushalter.html">Haushalter</a></h3>
+          <p>Das Geld des Hauses, jeden Monat in derselben Reihenfolge: zuerst geben, dann feste Kosten, dann das Geld für Essen, Tanken und Urlaub, dann zurücklegen. Von Hand eingetragen, ohne Bankimport.</p>
+          <blockquote class="vers">„Nun sucht man nicht mehr an den Haushaltern, denn daß sie treu erfunden werden.“ <cite>1. Korinther 4,2</cite></blockquote>
+        </div>
+        <a class="oeffnen" href="https://haushalter.henoch.app/" target="_blank" rel="noopener">Haushalter öffnen</a>
+      </li>
+      <li class="app">
+        <img src="app/schreiber.png" alt="" width="64" height="64">
+        <div>
+          <p class="bereich">Gemeinde · Dienst</p>
+          <h3><a href="schreiber.html">Schreiber</a></h3>
+          <p>Halte fest, was du beim Lesen erkennst, getippt oder mit dem Stift. Und bereite deine Predigt vor: vom ersten Gedanken bis zur Kanzel.</p>
+          <blockquote class="vers">„… ist gleich einem Hausvater, der aus seinem Schatz Neues und Altes hervorträgt.“ <cite>Matthäus 13,52</cite></blockquote>
+        </div>
+        <a class="oeffnen" href="https://schreiber.henoch.app/" target="_blank" rel="noopener">Schreiber öffnen</a>
+      </li>
+      <li class="app">
+        <img src="app/streiter.png" alt="" width="64" height="64">
+        <div>
+          <p class="bereich">Training · ich</p>
+          <h3><a href="streiter.html">Streiter</a></h3>
+          <p>Kraft- oder Cardiotraining ohne Ablenkung: immer nur das, was heute auf dem Plan steht. Satz für Satz, Meter für Meter. Vor der Übung das Gebet, danach der Dank.</p>
+          <blockquote class="vers">„Leide mit als ein guter Streiter Jesu Christi.“ <cite>2. Timotheus 2,3</cite></blockquote>
+        </div>
+        <a class="oeffnen" href="https://streiter.henoch.app/" target="_blank" rel="noopener">Streiter öffnen</a>
+      </li>
+    </ol>
+    <!-- Rondell auf dem Handy: Punkte zeigen, welche App gerade zu sehen ist, und springen dorthin -->
+    <div class="punkte" aria-label="Apps">
+      <button type="button" aria-label="Henoch" aria-current="true"></button>
+      <button type="button" aria-label="Haushalter"></button>
+      <button type="button" aria-label="Schreiber"></button>
+      <button type="button" aria-label="Streiter"></button>
     </div>
-    <div>
-      <h2 id="grundsaetze">Grundsätze</h2>
-      <ul class="principles">
-        <li><h4>Gnade statt Leistung.</h4><p>Keine Serien, keine Punkte, die verloren gehen – hier geht es um Ehrlichkeit und Wachstum.</p></li>
-        <li><h4>Deine Daten bleiben bei dir.</h4><p>Alles wird nur auf deinem Gerät gespeichert.</p></li>
-        <li><h4>Das Wort zuerst.</h4><p>Das Wort Gottes steht im Mittelpunkt und liegt in deiner Hand: Du liest in deiner eigenen Bibel. Gebete der lutherischen Väter, Luthers Kleiner Katechismus und Impulse zu den Evangelien und Episteln des Kirchenjahres helfen dir, geistlich zu reifen.</p></li>
-      </ul>
-    </div>
-    <div>
+
+  </section>
+
+  <!-- Der Kurzfilm, jetzt unter den Apps: zeigt Henoch selbst -->
+  <section class="kurzfilm" aria-labelledby="neuigkeiten">
+    <div class="film-text">
       <h2 id="neuigkeiten">Neuigkeiten</h2>
-      <!-- Höchstens fünf Beiträge, der neueste zuerst; die letzte Zeile ist immer das Archiv. -->
       <ul class="meldungen">
-        <li><a href="neuigkeiten/drei-neuerungen-2026/"><span class="news-date">Oktober 2026</span><span class="news-title">Ankommen, bleiben, lesen, zuhören</span><span class="news-text">Einrichtung, Wüstenwanderung, Lesepläne und das Treffen am Abendbrunnen: was neu ist und was es dir bringt.</span></a></li>
+        <li><a href="neuigkeiten/drei-neuerungen-2026/"><span class="news-date">Oktober 2026</span><span class="news-title">Ankommen, bleiben, lesen, zuhören</span><span class="news-text">Einrichtung, Wüstenwanderung, Lesepläne und das Treffen mit deinen Brüdern: was neu ist und was es dir bringt.</span></a></li>
         <li><a href="neuigkeiten/advent-2026/"><span class="news-date">Oktober 2026</span><span class="news-title">Wüstenwanderung im Advent</span><span class="news-text">Was die Adventszeit ist und wie du sie mit einer Wüstenzeit in Henoch nutzen kannst.</span></a></li>
         <li><a href="anleitung/"><span class="news-date">Oktober 2026</span><span class="news-title">Henoch Schritt für Schritt</span><span class="news-text">Die Anleitung: installieren, einrichten und mit der App durch den Tag gehen.</span></a></li>
-        <li class="archive"><a href="neuigkeiten/"><span class="news-title">Archiv</span><span class="news-text">Alle Beiträge nach Jahr und Monat.</span></a></li>
+        <li class="archiv"><a class="button" href="neuigkeiten/">Alle Beiträge im Archiv</a></li>
       </ul>
     </div>
+  </section>
+
+  <section class="mehr">
+    <div class="grundsaetze">
+      <h2 id="grundsaetze">Was alle vier verbindet</h2>
+      <ul class="principles">
+        <li><h4>Das Wort zuerst.</h4><p>Gottes Wort steht vorn, Gebet und Vorsatz folgen.</p></li>
+        <li><h4>Gnade statt Leistung.</h4><p>Keine Serien, keine Punkte, die verloren gehen.</p></li>
+        <li><h4>Kein Rückstand.</h4><p>Wer aussetzt, macht beim nächsten Schritt weiter.</p></li>
+        <li><h4>Deine Daten bleiben bei dir.</h4><p>Alles wird nur auf deinem Gerät gespeichert.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="anfang" aria-labelledby="anfangen">
+    <h2 id="anfangen">So fängst du an</h2>
+    <p class="lead">Alle vier Apps sind kostenlos und brauchen kein Konto. Du öffnest sie im Browser und legst sie auf deinen Home-Bildschirm: auf dem iPhone in Safari über „Teilen“ und „Zum Home-Bildschirm“, auf Android in Chrome über das Menü und „App installieren“.</p>
   </section>
 </main>
 
@@ -105,7 +156,16 @@
     </ul>
   </div>
 </footer>
-
 <script src="kontakt.js" defer></script>
+<script>
+(function(){
+  var list=document.querySelector('.apps'),dots=[].slice.call(document.querySelectorAll('.punkte button')),cards=list.children;
+  dots.forEach(function(d,i){d.addEventListener('click',function(){list.scrollTo({left:cards[i].offsetLeft-list.offsetLeft-18,behavior:'smooth'})})});
+  list.addEventListener('scroll',function(){
+    var i=Math.round(list.scrollLeft/(cards[1].offsetLeft-cards[0].offsetLeft));
+    dots.forEach(function(d,j){d.toggleAttribute('aria-current',j===i)});
+  },{passive:true});
+})();
+</script>
 </body>
 </html>

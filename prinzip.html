@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- Henoch Homepage 3.0.0 -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Das Henoch-Prinzip</title>
+  <meta name="description" content="Gott, Haus, Gemeinde, Training: wie Henoch, Haushalter, Schreiber und Streiter zusammengehören.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131A26" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="canonical" href="https://henoch.app/prinzip.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Henoch">
+  <meta property="og:title" content="Das Henoch-Prinzip">
+  <meta property="og:description" content="Gott, Haus, Gemeinde, Training: wie Henoch, Haushalter, Schreiber und Streiter zusammengehören.">
+  <meta property="og:url" content="https://henoch.app/prinzip.html">
+  <meta property="og:image" content="https://henoch.app/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Henoch – Die Sonne über dem Horizont und ein Weg, der zu ihr führt.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/literata-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="startseite.css">
+  <link rel="stylesheet" href="prinzip.css">
+  <link rel="stylesheet" href="seiten.css">
+</head>
+<body class="vb">
+<header class="w">
+  <nav class="bar" aria-label="Hauptmenü">
+    <a class="brand" href="./">Henoch</a>
+    <span class="bar-r"><a href="prinzip.html" aria-current="page">Das Prinzip</a><a href="anleitung/">Anleitung</a><a href="neuigkeiten/">Neuigkeiten</a></span>
+  </nav>
+</header>
+<nav class="wechsel w" aria-label="Die vier Apps"><a href="henoch.html"><img src="app/henoch.png" alt="" width="28" height="28"><span>Henoch</span></a><a href="haushalter.html"><img src="app/haushalter.png" alt="" width="28" height="28"><span>Haushalter</span></a><a href="schreiber.html"><img src="app/schreiber.png" alt="" width="28" height="28"><span>Schreiber</span></a><a href="streiter.html"><img src="app/streiter.png" alt="" width="28" height="28"><span>Streiter</span></a></nav>
+<main class="w">
+  <div class="prinzip-seite-kopf">
+    <p class="kicker">Das Henoch-Prinzip</p>
+    <h1>Gott, Haus, Gemeinde, Training.</h1>
+    <div class="zwei">
+      <blockquote class="schrift gross"><p>„Und dieweil er ein göttliches Leben führte, nahm ihn Gott hinweg, und er ward nicht mehr gesehen.“</p><cite>1. Mose 5,24</cite></blockquote>
+      <p class="lead">Für Henoch war Gott nicht nur ein Teil seines Lebens. Sein Leben mit Gott trug alles. So ist auch hier die Reihenfolge gemeint. Nicht als Rangliste der Wichtigkeit, sondern als Richtung, in der eins das andere trägt. Deine Beziehung mit Gott gibt dir die Kraft, auszuhalten, zu dienen und zu trainieren. Alles zur Ehre Gottes.</p>
+    </div>
+  </div>
+
+  <ul class="telefone" aria-label="Die vier Apps"><li><a href="henoch.html"><figure class="geraet"><picture><source srcset="bild/henoch-heute-dunkel.webp" media="(prefers-color-scheme: dark)"><img src="bild/henoch-heute.webp" alt="Henoch, Seite „Heute“" width="824" height="1732" decoding="async"></picture></figure><span>Henoch</span></a></li><li><a href="haushalter.html"><figure class="geraet"><picture><source srcset="bild/haushalter-heute-dunkel.webp" media="(prefers-color-scheme: dark)"><img src="bild/haushalter-heute.webp" alt="Haushalter, Seite „Heute“" width="824" height="1732" decoding="async"></picture></figure><span>Haushalter</span></a></li><li><a href="schreiber.html"><figure class="geraet"><picture><source srcset="bild/schreiber-predigt-dunkel.webp" media="(prefers-color-scheme: dark)"><img src="bild/schreiber-predigt.webp" alt="Schreiber, eine Predigt" width="824" height="1732" decoding="async"></picture></figure><span>Schreiber</span></a></li><li><a href="streiter.html"><figure class="geraet"><picture><source srcset="bild/streiter-heute-dunkel.webp" media="(prefers-color-scheme: dark)"><img src="bild/streiter-heute.webp" alt="Streiter, Seite „Heute“" width="824" height="1732" decoding="async"></picture></figure><span>Streiter</span></a></li></ul>
+  <div class="punkte telefon-punkte" aria-label="Apps"><button type="button" aria-label="Henoch" aria-current="true"></button><button type="button" aria-label="Haushalter"></button><button type="button" aria-label="Schreiber"></button><button type="button" aria-label="Streiter"></button></div>
+  <script>
+  (function(){
+    var list=document.querySelector('.telefone'),dots=[].slice.call(document.querySelectorAll('.telefon-punkte button')),items=list.children;
+    dots.forEach(function(d,i){d.addEventListener('click',function(){list.scrollTo({left:items[i].offsetLeft-items[0].offsetLeft,behavior:'smooth'})})});
+    list.addEventListener('scroll',function(){
+      var i=Math.round(list.scrollLeft/(items[1].offsetLeft-items[0].offsetLeft));
+      dots.forEach(function(d,j){d.toggleAttribute('aria-current',j===i)});
+    },{passive:true});
+  })();
+  </script>
+
+  <section class="ordnung-liste" aria-labelledby="ordnung-titel">
+    <h2 id="ordnung-titel">Die Richtung und ihre Begleiter</h2>
+    <ol><li><span class="stufe">Gott</span><img src="app/henoch.png" alt="" width="48" height="48"><div><h3><a href="henoch.html">Henoch</a></h3><p>Alles beginnt bei Ihm. Henoch ordnet den Tag: Gebet am Morgen und am Abend, Gottes Wort, der Katechismus und deine Gewohnheiten.</p></div></li><li><span class="stufe">Haus</span><img src="app/haushalter.png" alt="" width="48" height="48"><div><h3><a href="haushalter.html">Haushalter</a></h3><p>Deine Familie und das, wovon ihr lebt. Haushalter hilft dir, treu zu verwalten, was deinem Haus anvertraut ist.</p></div></li><li><span class="stufe">Gemeinde</span><img src="app/schreiber.png" alt="" width="48" height="48"><div><h3><a href="schreiber.html">Schreiber</a></h3><p>Der Dienst an den Brüdern und Schwestern. Schreiber hält fest, was du erkennst, und hilft dir, es weiterzugeben, bis zur Predigt.</p></div></li><li><span class="stufe">Ich</span><img src="app/streiter.png" alt="" width="48" height="48"><div><h3><a href="streiter.html">Streiter</a></h3><p>Das Training steht zuletzt, nicht weil es unwichtig wäre, sondern weil es dient. Streiter hält dich bei Kräften.</p></div></li></ol>
+  </section>
+
+  <section class="verbindet" aria-labelledby="verbindet-titel">
+    <h2 id="verbindet-titel">Was alle vier verbindet</h2>
+    <ul class="principles"><li><h4>Das Wort zuerst.</h4><p>In jeder App steht Gottes Wort vor dem Plan: vor dem Tag, vor dem Monat, vor dem Training.</p></li><li><h4>Gnade statt Leistung.</h4><p>Keine Serien, keine Punkte, kein Rückstand. Festgehalten wird, was war, nie bewertet.</p></li><li><h4>Deine Daten bleiben bei dir.</h4><p>Alles liegt nur auf deinem Gerät, ohne Konto, ohne Tracker. Sicherung und Export gehören dir.</p></li><li><h4>Jede App steht für sich.</h4><p>Du nimmst nur, was du brauchst. Gestaltung und Bedienung sind überall gleich.</p></li></ul>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="prinzip.html">Das Prinzip</a></li>
+      <li><a href="anleitung/">Anleitung</a></li>
+      <li><a href="neuigkeiten/">Neuigkeiten</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+      <li>Kontakt: <a data-kontakt>kontakt (at) henoch.app</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="kontakt.js" defer></script>
+</body>
+</html>
