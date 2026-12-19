@@ -1,5 +1,9 @@
 # Changelog Homepage henoch.app
 
+## 3.1.0 – 19. Dezember 2026
+
+- Neuer Beitrag unter Neuigkeiten: „Ein Weg, vier Apps: das Henoch-Prinzip“ (`neuigkeiten/henoch-prinzip/`). Die vier Apps als Kacheln wie auf der Startseite, zwei nebeneinander, mit Knopf zur Seite der App. Eingetragen im Archiv, auf der Startseite und in der Sitemap.
+
 ## 3.0.4 – 19. Dezember 2026
 
 - Neues Vorschaubild `og.png` für geteilte Links: „Das Henoch-Prinzip“, „Ein Mann, der mit Gott lebt.“, die vier Apps, Sonne mit Bögen auf dem Horizont. Mit Versionsnummer, damit Messenger das neue Bild holen.
