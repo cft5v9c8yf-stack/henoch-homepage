@@ -4,6 +4,14 @@
 
 - Neuer Beitrag unter Neuigkeiten: „Ein Weg, vier Apps: das Henoch-Prinzip“ (`neuigkeiten/henoch-prinzip/`). Die vier Apps als Kacheln wie auf der Startseite, zwei nebeneinander, mit Knopf zur Seite der App. Eingetragen im Archiv, auf der Startseite und in der Sitemap.
 
+## 3.0.6 – 19. Dezember 2026
+
+- Das Prinzip: Schreiber zeigt jetzt wie die anderen drei die Seite „Heute“ (`bild/schreiber-heute.webp`, hell und dunkel) statt einer Predigt.
+
+## 3.0.5 – 19. Dezember 2026
+
+- Seiten der vier Apps: Am Rechner beginnt der Text jetzt bei allen auf derselben Höhe, oben neben den Bildern. Vorher stand er mittig zu den Bildern, darum fingen Henoch und Streiter mit ihren kürzeren Überschriften tiefer an.
+
 ## 3.0.4 – 19. Dezember 2026
 
 - Neues Vorschaubild `og.png` für geteilte Links: „Das Henoch-Prinzip“, „Ein Mann, der mit Gott lebt.“, die vier Apps, Sonne mit Bögen auf dem Horizont. Mit Versionsnummer, damit Messenger das neue Bild holen.
