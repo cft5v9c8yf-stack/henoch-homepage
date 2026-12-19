@@ -1,5 +1,9 @@
 # Changelog Homepage henoch.app
 
+## 3.0.6 – 19. Dezember 2026
+
+- Das Prinzip: Schreiber zeigt jetzt wie die anderen drei die Seite „Heute“ (`bild/schreiber-heute.webp`, hell und dunkel) statt einer Predigt.
+
 ## 3.0.5 – 19. Dezember 2026
 
 - Seiten der vier Apps: Am Rechner beginnt der Text jetzt bei allen auf derselben Höhe, oben neben den Bildern. Vorher stand er mittig zu den Bildern, darum fingen Henoch und Streiter mit ihren kürzeren Überschriften tiefer an.
