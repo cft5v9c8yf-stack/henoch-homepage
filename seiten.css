@@ -1,0 +1,197 @@
+/* Entwurf: Unterseiten (Prinzip und je eine Seite pro App). Baut auf style.css, startseite.css, prinzip.css auf. */
+
+/* Wechsel zwischen den vier Apps, unter dem Kopf */
+.wechsel{display:flex;gap:6px;margin-top:18px;padding-bottom:4px;overflow-x:auto;scrollbar-width:none}
+.wechsel::-webkit-scrollbar{display:none}
+.wechsel a{flex:none;display:flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border:1px solid var(--rule);border-radius:999px;color:var(--ink);text-decoration:none;font:600 .92rem/1 var(--sans);min-height:44px}
+.wechsel img{width:30px;height:30px;border-radius:8px}
+.wechsel a[aria-current]{background:var(--sheet);border-color:var(--sun);box-shadow:inset 0 0 0 1px var(--sun)}
+
+/* Kopf einer App-Seite */
+.app-kopf{display:grid;gap:36px;padding:clamp(28px,4vw,48px) 0 clamp(40px,6vw,64px)}
+.app-kopf h1{margin:0;font-size:clamp(2.1rem,4.2vw,3.4rem);font-weight:600;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+.app-kopf .schrift{margin:0 0 26px}
+.bilder{display:flex;justify-content:center;gap:18px;align-items:flex-start}
+.telefon{margin:0;width:min(100%,290px);aspect-ratio:390/844;border-radius:30px;overflow:hidden;border:1px solid var(--rule);background:var(--sheet);box-shadow:0 18px 40px -24px rgb(0 0 0/.45)}
+.telefon img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.telefon.zweites{margin-top:56px}
+
+/* Was die App tut */
+.vb section.funktionen,.vb section.im-prinzip,.vb section.andere,.vb section.ordnung-liste,.vb section.verbindet{padding:40px 0 48px;border-top:1px solid var(--rule)}
+.vb section.funktionen{border-top:2px solid var(--ink)}
+.funktionen h2,.andere h2,.ordnung-liste h2,.verbindet h2{margin:0 0 20px;font-size:clamp(1.4rem,2.4vw,1.8rem)}
+.funktionen ul{display:grid;gap:4px 40px}
+.funktionen li{padding:14px 0;border-top:1px solid var(--rule)}
+.funktionen h3{margin:0 0 4px;font-size:1.12rem;font-weight:600}
+.funktionen li p{margin:0;font:400 .98rem/1.55 var(--sans);color:var(--ink)}
+.hinweis{margin:18px 0 0;padding:12px 16px;background:var(--gold-soft);border-radius:var(--radius);font:400 .95rem/1.5 var(--sans)}
+
+/* Im Henoch-Prinzip */
+.im-prinzip h2{margin:0 0 10px;font-size:clamp(1.4rem,2.4vw,1.8rem)}
+.im-prinzip .lead{margin:0;max-width:38em;font-size:1.05rem;line-height:1.65}
+.im-prinzip .weiter{margin-top:16px}
+
+/* Die anderen Begleiter */
+.andere ul{display:grid;gap:12px}
+.andere a{display:grid;grid-template-columns:44px 1fr;gap:2px 14px;padding:16px;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--radius);color:var(--ink);text-decoration:none}
+.andere img{grid-row:span 3;width:44px;height:44px;border-radius:11px}
+.andere .bereich{margin:0;font:600 .7rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.andere strong{font-size:1.15rem;line-height:1.2}
+.andere strong::after{content:" →";color:var(--muted)}
+.andere .kurz{font:400 .93rem/1.45 var(--sans);color:var(--muted)}
+@media(hover:hover){.andere a:hover{border-color:var(--sun)}}
+
+/* Seite „Das Henoch-Prinzip“ */
+.prinzip-seite-kopf{padding:clamp(32px,5vw,56px) 0 32px}
+.prinzip-seite-kopf h1{margin:0 0 28px;font-size:clamp(2.3rem,5vw,4rem);font-weight:600;line-height:1.04;letter-spacing:-.022em;text-wrap:balance}
+.zwei{display:grid;gap:24px}
+.zwei .lead{margin:0;font-size:1.05rem;line-height:1.65}
+.telefone{display:flex;gap:16px;margin:8px -18px 24px;padding:8px 18px 12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;list-style:none}
+.telefone::-webkit-scrollbar{display:none}
+.telefone li{flex:0 0 62%;scroll-snap-align:center}
+.telefone a{display:grid;gap:10px;justify-items:center;color:var(--ink);text-decoration:none;font:600 1rem/1 var(--sans)}
+.telefone .telefon{width:100%}
+.ordnung-liste ol{margin:0;padding:0;list-style:none}
+.ordnung-liste li{display:grid;grid-template-columns:5.5em 48px 1fr;gap:16px;align-items:start;padding:18px 0;border-top:1px solid var(--rule)}
+.ordnung-liste .stufe{padding-top:12px;font:600 .75rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--rubric)}
+.ordnung-liste img{width:48px;height:48px;border-radius:12px}
+.ordnung-liste .leer{width:48px;height:48px;border-radius:12px;border:1.5px dashed var(--rule)}
+.ordnung-liste h3{margin:0 0 4px;font-size:1.2rem}
+.ordnung-liste h3 a{color:var(--ink);text-decoration-color:var(--sun);text-underline-offset:4px}
+.ordnung-liste li p{margin:0;font:400 .98rem/1.55 var(--sans)}
+.ordnung-liste .ohne h3,.ordnung-liste .ohne p{color:var(--muted)}
+.verbindet .principles{display:grid;gap:0 40px}
+
+@media(max-width:560px){
+  .ordnung-liste li{grid-template-columns:48px 1fr;gap:4px 14px}
+  .ordnung-liste .stufe{grid-column:1/-1;padding:0}
+  .telefon.zweites{display:none}
+}
+@media(min-width:900px){
+  .app-kopf{grid-template-columns:6fr 5fr;gap:56px;align-items:center}
+  .funktionen ul{grid-template-columns:1fr 1fr}
+  .andere ul{grid-template-columns:repeat(3,1fr)}
+  .andere a{grid-template-columns:1fr;align-content:start}
+  .andere img{grid-row:auto;margin-bottom:8px}
+  .zwei{grid-template-columns:5fr 7fr;gap:56px}
+  .telefone{margin:8px 0 32px;padding:8px 0 12px;overflow:visible}
+  .telefone li{flex:1 1 0}
+  .verbindet .principles{grid-template-columns:1fr 1fr}
+}
+.verbindet .principles li{padding:12px 0;border-top:1px solid var(--rule)}
+.verbindet .principles h4{margin:0 0 2px}
+.telefon img.ganz{object-fit:contain;object-position:center top;background:#f6f4ef}
+.bar-r a{white-space:nowrap}
+/* Handy: alle vier Apps nebeneinander, Symbol über dem Namen */
+@media(max-width:560px){
+  .wechsel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow:visible}
+  .wechsel a{flex-direction:column;justify-content:center;gap:4px;padding:8px 2px;border-radius:14px;font-size:.78rem;min-height:0}
+  .wechsel img{width:34px;height:34px;border-radius:9px}
+}
+/* iPad im Querformat (Schreiber) */
+.telefon.tablet{width:100%;max-width:620px;aspect-ratio:1180/820;border-radius:22px;border:9px solid #1d2330;box-shadow:0 22px 50px -26px rgb(0 0 0/.5)}
+.telefon.tablet img{object-fit:cover;object-position:top}
+@media(prefers-color-scheme:dark){.telefon.tablet{border-color:#0b0f16}}
+@media(min-width:900px){.app-kopf:has(.tablet){grid-template-columns:5fr 6fr}}
+/* iPad-Rand: gleichmäßig schwarz, runde Ecken wie beim Gerät, Kamera oben in der Mitte */
+.telefon.tablet{position:relative;border:12px solid #111318;border-radius:30px;background:#111318;outline:1px solid #3a3f4a;outline-offset:-1px}
+.telefon.tablet img{border-radius:18px}
+.telefon.tablet::before{content:"";position:absolute;top:-8px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:#2a2f3a;z-index:1}
+@media(prefers-color-scheme:dark){.telefon.tablet{border-color:#111318;outline-color:#4a5160}}
+/* Handy: Symbole kleiner, ohne Umrandung; die aktuelle App mit goldenem Strich unter dem Namen */
+@media(max-width:560px){
+  .wechsel{gap:0;margin-top:10px}
+  .wechsel a,.wechsel a[aria-current]{border:0;background:none;box-shadow:none;padding:6px 0;gap:3px;font-size:.74rem;font-weight:600;color:var(--muted)}
+  .wechsel img{width:26px;height:26px;border-radius:7px}
+  .wechsel a[aria-current]{color:var(--ink)}
+  .wechsel a[aria-current] span{text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:2px;text-underline-offset:4px}
+}
+
+/* Handy: ein gleichmäßiger Rhythmus. Abschnitte 32 oben, 40 unten; Überschrift zu Text 8, Text zu Inhalt 20. */
+@media(max-width:560px){
+  .bar{gap:12px;padding-top:calc(16px + env(safe-area-inset-top,0px))}
+  .brand{font-size:1.2rem}
+  .bar-r{gap:14px}
+  .bar-r a{font-size:.92rem}
+  .wechsel{margin-top:12px;padding-bottom:0}
+  html .blick-text{gap:24px;padding:24px 0 40px}
+  html .blick-text h1{font-size:2.3rem;line-height:1.05}
+  html .blick-text .kicker{margin-bottom:10px}
+  html .blick-text .sub{margin:14px 0 20px;font-size:1.06rem}
+  html .rechts{gap:16px}
+  html .vb section.prinzip,html .vb section.kurzfilm,html .vb section.mehr,
+  html .vb section.funktionen,html .vb section.im-prinzip,html .vb section.andere,
+  html .vb section.ordnung-liste,html .vb section.verbindet{padding:32px 0 40px}
+  html .prinzip h2,html .kurzfilm h2,html .funktionen h2,html .andere h2,html .im-prinzip h2,html .ordnung-liste h2,html .verbindet h2{margin:0 0 8px;font-size:1.5rem;line-height:1.15}
+  html .unter{margin:0}
+  html .apps{margin-top:20px}
+  html .punkte{margin-top:8px}
+  html .ordnung{margin-top:20px;padding-top:16px;gap:12px}
+  html .vb section.kurzfilm{gap:24px}
+  html .kurzfilm .lead{font-size:1rem}
+  html .inst{margin-top:20px;padding-top:16px}
+  html .kurzfilm .film-bild{width:min(100%,260px)}
+  html .mehr{gap:28px}
+  html .mehr h2{margin-bottom:8px}
+  html .app-kopf{gap:28px;padding:24px 0 40px}
+  html .app-kopf h1{font-size:2.1rem}
+  html .app-kopf .schrift{margin-bottom:20px}
+  html .funktionen ul{margin-top:12px}
+  html .andere ul{margin-top:12px}
+  footer ul{gap:0 16px;padding-top:12px}
+}
+
+/* Gerätebilder (iPhone, iPad): Rahmen und Statusleiste sind im Bild, hell und dunkel je ein Bild */
+.geraet{margin:0}
+.geraet img{display:block;width:100%;height:auto;filter:drop-shadow(0 26px 28px rgb(16 20 28/.22)) drop-shadow(0 4px 8px rgb(16 20 28/.14))}
+.bilder{display:flex;justify-content:center;align-items:flex-start;gap:clamp(14px,3vw,30px);padding-bottom:8px}
+.bilder .geraet{flex:0 1 250px;min-width:0}
+.bilder .geraet.zweites{margin-top:clamp(36px,6vw,72px)}
+.bilder.mit-tablet{position:relative;display:block;padding:0 9% clamp(40px,7vw,70px) 0}
+.bilder.mit-tablet .tablet{width:100%;max-width:none}
+.bilder.mit-tablet .geraet.zweites{position:absolute;right:0;bottom:0;width:27%;margin:0}
+.telefone .geraet{width:100%}
+@media(prefers-color-scheme:dark){.geraet img{filter:drop-shadow(0 26px 30px rgb(0 0 0/.45)) drop-shadow(0 4px 8px rgb(0 0 0/.3))}}
+:root[data-theme=dark] .geraet img{filter:drop-shadow(0 26px 30px rgb(0 0 0/.45)) drop-shadow(0 4px 8px rgb(0 0 0/.3))}
+:root[data-theme=light] .geraet img{filter:drop-shadow(0 26px 28px rgb(16 20 28/.22)) drop-shadow(0 4px 8px rgb(16 20 28/.14))}
+@media(min-width:900px){
+  .app-kopf{grid-template-columns:6fr 5fr}
+  .app-kopf:has(.mit-tablet){grid-template-columns:5fr 6fr}
+}
+@media(max-width:560px){
+  .bilder{gap:14px;margin:0 -4px}
+  .bilder .geraet{flex-basis:50%}
+  .bilder .geraet.zweites{margin-top:36px}
+}
+.hinweis a{color:inherit;text-decoration-color:var(--sun);text-underline-offset:3px}
+
+/* Handy: erst Aussage und Knopf, dann die Geräte, dann das Bibelwort */
+@media(max-width:899px){
+  .app-kopf .links{display:contents}
+  html .app-kopf.app-kopf{display:flex;flex-direction:column;gap:0}
+  .app-kopf .kicker{margin-bottom:10px}
+  .app-kopf .kicker{order:1}
+  .app-kopf h1{order:2}
+  .app-kopf .sub{order:3;margin:14px 0 22px}
+  .app-kopf .links > p:has(.button){order:4;margin:0}
+  .app-kopf .bilder{order:5;margin-top:32px}
+  .app-kopf .schrift{order:6;margin:36px 0 0}
+}
+@media(max-width:560px){
+  .app-kopf .links > p:has(.button) .button{display:flex;justify-content:center;width:100%;min-height:52px;font-size:1.05rem}
+  .bilder{margin:0 -6px;gap:10px}
+  .bilder .geraet{flex-basis:50%}
+  .bilder.mit-tablet{margin:32px 0 0;padding:0 10% 64px 0}
+  .bilder.mit-tablet .geraet.zweites{width:31%}
+  .funktionen li{padding:16px 0}
+  .funktionen h3{font-size:1.08rem}
+  .funktionen li p{font-size:.97rem}
+  .andere a{padding:14px 16px;align-items:start}
+}
+/* Prinzip-Seite, Handy: die vier Geräte als Rondell, immer genau eins zu sehen */
+@media(max-width:899px){
+  .telefone{gap:0;margin:8px -18px 0;padding:8px 0 4px;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
+  .telefone li{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;justify-content:center}
+  .telefone a{width:min(68%,270px)}
+  .telefon-punkte{margin:6px 0 28px}
+}

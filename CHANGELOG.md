@@ -1,5 +1,15 @@
 # Changelog Homepage henoch.app
 
+## 3.0.0 – 19. Dezember 2026
+
+Neue Startseite: das Henoch-Prinzip und die vier Apps.
+
+- Startseite: „Ein Mann, der mit Gott lebt.“ mit 1. Mose 5,24. Darunter die vier Apps in der Reihenfolge Gott, Haus, Gemeinde, Training: Henoch (mein.henoch.app), Haushalter (haushalter.henoch.app), Schreiber (schreiber.henoch.app), Streiter (streiter.henoch.app). Auf dem Handy als Rondell zum Wischen.
+- Neuigkeiten mit Knopf zum Archiv, „Was alle vier verbindet“ mit vier Grundsätzen, „So fängst du an“. Der Kurzfilm und die Installationsanleitung stehen nicht mehr auf der Startseite.
+- Neue Seiten: `prinzip.html` (Das Henoch-Prinzip) und je eine Seite für Henoch, Haushalter, Schreiber und Streiter mit Bildschirmfotos im iPhone- und iPad-Rahmen, hell oder dunkel nach dem Farbmodus des Geräts (`bild/`). Unter dem Kopf auf jeder dieser Seiten die Leiste mit den vier Apps (`app/`).
+- Neue Stylesheets `prinzip.css` und `seiten.css`. Im Menü aller Seiten steht jetzt „Das Prinzip“.
+- Die Sonne über dem Fuß der Unterseiten hat die drei feinen Bögen wie in den App-Symbolen.
+
 ## 2.1.0 – 23. November 2026
 
 Startseite: Kurzfilm statt Umschalter.
