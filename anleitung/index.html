@@ -174,6 +174,14 @@ footer a { display: inline-block; padding: 10px 4px 10px 0; color: inherit; }
 /* Unterseiten: Horizontlinie mit der Sonne über dem Fuß */
 .seite footer ul { position: relative; border-top: 2px solid var(--ink); }
 .seite footer ul::before { content: ""; position: absolute; right: 8%; bottom: 100%; margin-bottom: 2px; width: 84px; height: 42px; border-radius: 84px 84px 0 0; background: var(--sun); }
+/* Drei feine Bögen um die Sonne, wie in den App-Symbolen */
+.seite footer ul::after { content: ""; position: absolute; right: calc(8% - 84px); bottom: 100%; margin-bottom: 2px; width: 252px; height: 127px; pointer-events: none; background: var(--muted); opacity: .45; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 252 127'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.5'%3E%3Cpath d='M55 127a71 71 0 0 1 142 0'/%3E%3Cpath d='M27 127a99 99 0 0 1 198 0'/%3E%3Cpath d='M0.75 127a125.25 125.25 0 0 1 250.5 0'/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 252 127'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.5'%3E%3Cpath d='M55 127a71 71 0 0 1 142 0'/%3E%3Cpath d='M27 127a99 99 0 0 1 198 0'/%3E%3Cpath d='M0.75 127a125.25 125.25 0 0 1 250.5 0'/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat; }
+@media (max-width: 560px) {
+  .seite footer ul::before, .seite footer ul::after { transform: scale(.65); transform-origin: 50% 100%; }
+  .seite footer ul::before { right: calc(8% + 24px); }
+  .seite footer ul::after { right: calc(8% - 60px); }
+  html { overflow-x: clip; }
+}
 .hint { margin: 40px 0 0; font-family: var(--sans); color: var(--muted); font-size: 0.92rem; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 </style>
